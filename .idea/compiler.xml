@@ -6,11 +6,6 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-      </profile>
-      <profile name="Annotation profile for backend" enabled="true">
-        <sourceOutputDir name="../../AI-studyHub/backend/target/generated-sources/annotations" />
-        <sourceTestOutputDir name="../../AI-studyHub/backend/target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
         <module name="backend" />
       </profile>
     </annotationProcessing>
