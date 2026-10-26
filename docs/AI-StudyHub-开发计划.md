@@ -41,7 +41,7 @@
 - [ ] **Day 04 · 10/25｜Prompt 与模型参数**  
   任务：学习 System/User Prompt、Temperature、Token、上下文窗口；完善请求 DTO。  
   验收：对比至少两种 Prompt 的输出并记录差异。
-- [ ] **Day 05 · 10/26｜SSE 流式响应**  
+- [x] **Day 05 · 10/26｜SSE 流式响应**
   任务：学习 Reactor Flux / SSE；建立服务端流式聊天接口。  
   验收：客户端逐段收到模型输出，非整段等待。
 - [ ] **Day 06 · 10/27｜多轮会话**  
