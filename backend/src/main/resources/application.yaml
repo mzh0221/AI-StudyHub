@@ -6,3 +6,6 @@ spring:
       api-key: ${DEEPSEEK_API_KEY}
       chat:
         model: deepseek-flash
+        thinking:
+          type: disabled
+        temperature: 1.2
