@@ -20,7 +20,10 @@ public class ChatController {
 
     @PostMapping("/chat")
     public ChatResponse chat(@Valid @RequestBody ChatRequest request) {
-        String answer = chatService.chat(request.message());
+        String answer = chatService.chat(
+                request.conversationId(),
+                request.message()
+        );
         return new ChatResponse(answer);
     }
     @PostMapping(
@@ -28,6 +31,9 @@ public class ChatController {
             produces = MediaType.TEXT_EVENT_STREAM_VALUE
     )
     public Flux<String> streamChat(@Valid @RequestBody ChatRequest request) {
-        return chatService.streamChat(request.message());
+        return chatService.streamChat(
+                request.conversationId(),
+                request.message()
+        );
     }
 }
