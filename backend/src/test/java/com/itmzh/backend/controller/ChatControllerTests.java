@@ -4,8 +4,9 @@ import com.itmzh.backend.exception.ChatServiceException;
 import com.itmzh.backend.service.ChatService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
+import com.itmzh.backend.document.DocumentRepository;
+import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.junit.jupiter.api.Test;
 import java.nio.charset.StandardCharsets;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -22,9 +23,15 @@ import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
-@SpringBootTest(properties = "spring.ai.deepseek.api-key=test-only-not-a-real-key")
+@SpringBootTest(properties = {
+        "spring.ai.deepseek.api-key=test-only-not-a-real-key",
+        "spring.flyway.enabled=false",
+        "spring.autoconfigure.exclude=org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration"
+})
 @AutoConfigureMockMvc
 class ChatControllerTests {
+    @MockitoBean
+    private DocumentRepository documentRepository;
     @MockitoBean
     private ChatService service;
     @Autowired

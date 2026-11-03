@@ -1,6 +1,17 @@
 spring:
   application:
     name: backend
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/studyhub
+    username: studyhub
+    password: ${POSTGRES_PASSWORD}
+  flyway:
+    baseline-on-migrate: true
+    baseline-version: "0"
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
   ai:
     deepseek:
       api-key: ${DEEPSEEK_API_KEY}
@@ -14,3 +25,20 @@ spring:
 logging:
   level:
     org.springframework.ai.chat.model.MessageAggregator: OFF
+
+studyhub:
+  documents:
+    storage-directory: ${STUDYHUB_UPLOAD_DIRECTORY:data/uploads}
+    max-bytes: 10485760
+    max-pages: 200
+    max-characters: 2000000
+    chunk-size: 600
+    overlap: 100
+    max-chunks: 5000
+  embedding:
+    base-url: ${OLLAMA_BASE_URL:http://127.0.0.1:11434}
+    model: ${EMBEDDING_MODEL:bge-m3}
+    dimensions: ${EMBEDDING_DIMENSIONS:1024}
+    batch-size: 4
+    max-attempts: 3
+    timeout-seconds: 120

@@ -1,0 +1,160 @@
+{
+  "ranAt": "2026-11-03T15:27:01.058730+00:00",
+  "baseUrl": "http://127.0.0.1:8080",
+  "kind": "synthetic-fixture smoke test, not a retrieval benchmark",
+  "documents": [
+    {
+      "id": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+      "filename": "java-notes.pdf",
+      "pageCount": 3,
+      "chunkCount": 2,
+      "pagesWithText": [
+        1,
+        3
+      ],
+      "model": "bge-m3",
+      "dimensions": 1024,
+      "elapsedSeconds": 1.698
+    },
+    {
+      "id": "342ff73d-86d1-4f91-8c30-b2249215723f",
+      "filename": "postgres-notes.pdf",
+      "pageCount": 3,
+      "chunkCount": 2,
+      "pagesWithText": [
+        1,
+        3
+      ],
+      "model": "bge-m3",
+      "dimensions": 1024,
+      "elapsedSeconds": 0.085
+    },
+    {
+      "id": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+      "filename": "astronomy-notes.pdf",
+      "pageCount": 3,
+      "chunkCount": 2,
+      "pagesWithText": [
+        1,
+        3
+      ],
+      "model": "bge-m3",
+      "dimensions": 1024,
+      "elapsedSeconds": 0.131
+    }
+  ],
+  "searches": [
+    {
+      "query": "Spring 中通过构造方法注入依赖是什么？",
+      "expectedFile": "java-notes.pdf",
+      "expectedEvidenceInTop3": true,
+      "hits": [
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.6668509443655966
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.5978046354360338
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.4267842940454488
+        }
+      ],
+      "elapsedSeconds": 0.098
+    },
+    {
+      "query": "PostgreSQL 如何支持向量相似度检索？",
+      "expectedFile": "postgres-notes.pdf",
+      "expectedEvidenceInTop3": true,
+      "hits": [
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.678819919367404
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.6421192457818496
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.42029801616014206
+        }
+      ],
+      "elapsedSeconds": 0.095
+    },
+    {
+      "query": "月球围绕哪颗行星运行？",
+      "expectedFile": "astronomy-notes.pdf",
+      "expectedEvidenceInTop3": true,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.664422551657143
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.5756476756824229
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3467006317855459
+        }
+      ],
+      "elapsedSeconds": 0.037
+    }
+  ],
+  "boundaryChecks": {
+    "documentFilter": true,
+    "emptyFilterReturnsNoHits": true,
+    "fakePdfRejected415": true,
+    "oversizeRejected413": true,
+    "invalidTopKRejected400": true
+  }
+}

@@ -1,6 +1,8 @@
 package com.itmzh.backend.exception;
 
 import com.itmzh.backend.dto.ErrorResponse;
+import com.itmzh.backend.document.DocumentError;
+import org.springframework.web.multipart.MaxUploadSizeExceededException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.*;
@@ -31,6 +33,18 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
             HttpStatusCode status, WebRequest request) {
         return json(HttpStatus.BAD_REQUEST, "INVALID_REQUEST_BODY",
                 "请求体无法读取，请检查 JSON 格式和字段类型");
+    }
+
+    @ExceptionHandler(DocumentError.class)
+    public ResponseEntity<Object> handleDocumentError(DocumentError exception) {
+        return json(exception.status(), exception.code(), exception.getMessage());
+    }
+
+    @Override
+    protected ResponseEntity<Object> handleMaxUploadSizeExceededException(
+            MaxUploadSizeExceededException exception, HttpHeaders headers,
+            HttpStatusCode status, WebRequest request) {
+        return json(HttpStatus.CONTENT_TOO_LARGE, "FILE_TOO_LARGE", "PDF 文件超过大小限制");
     }
 
     @ExceptionHandler(ChatServiceException.class)

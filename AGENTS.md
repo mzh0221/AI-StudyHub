@@ -47,3 +47,18 @@
 - 已通过 Maven test：14 tests，0 failures，0 errors，包含 Boot MVC 接口、中文 SSE 字节、流前/流中模型错误、请求校验、实际 ChatClient + 模拟 ChatModel 的历史传入/会话隔离/旧历史淘汰。上下文测试使用占位密钥，无真实网络模型请求。运行环境为 JDK 24.0.2，编译 release 21；未验证 JDK 21 运行环境。Maven Wrapper 在沙箱内缓存路径写入失败，最终使用已缓存的同版本 Maven 3.10.0 执行测试。
 - README 已按实际功能重写，新增 `.env.example`、根目录密钥文件忽略规则与 `docs/第一周验收.md`。W1 全部勾选依据此前真实验收 + 本轮自动化结果；Temperature 实验仍无有效因果结论，IDEA 资源缺失根因和用户身份授权隔离仍未解决。本轮未重新调用 DeepSeek。
 - 下一教学步为 Day 08 PostgreSQL + pgvector 数据库准备；开始前先核对 Docker 环境。W2 及之后仍未实现，不因日期自动标记完成。
+
+- 2026-11-03 Day 08：用户要求先由其亲手操作，已指导创建 compose.yaml、.env 并成功启动 pgvector/pgvector:0.8.7-pg17；用户提供 psql 真实结果，vector 扩展版本 0.8.7。数据库 studyhub、用户 studyhub，本机 127.0.0.1:5432，命名卷持久化。用户已手动添加 JDBC Starter 和 PostgreSQL runtime 驱动。
+- 用户随后授权代为完成当前数据库连接配置，并明确禁止 Computer Use；后续不要使用电脑界面工具。已添加 spring.datasource URL/用户名/密码变量，并创建被 Git 忽略的本机 BackendApplication-local 运行配置，IDEA 已识别含 DEEPSEEK_API_KEY、POSTGRES_PASSWORD；原 BackendApplication 配置保留。独立配置含本机密钥，不读取展示、不提交。曾试写 workspace 配置未被运行中的 IDE 采纳，已撤回该密码变更，改用独立配置。
+- 已通过 IDEA build 和 Maven 14 项测试；现有聊天测试排除数据库自动配置，保持不依赖外部数据库。已通过 BackendApplication-local 启动后端，GET /actuator/health 与 /api/health 均 HTTP 200、UP；运行日志显示 HikariPool 新增真实 org.postgresql.jdbc.PgConnection，确认 Java 后端已连通数据库。未调用真实模型。数据库连接配置和验证已完成；文档/Chunk 元数据表尚未设计，Day 08 暂不整项勾选。下一步教学表结构设计，然后再进入上传。
+
+- 2026-11-03：用户授权直接创建 documents 表。已新增 `docs/sql/01-create-documents.sql`，确认 public.documents 原先不存在后执行成功；通过 psql `\d documents` 核对 id/filename/file_size/status/created_at 五字段、UUID 与时间默认值、主键及大小/状态约束。未插入业务数据。下一步为 document_chunks 表设计与创建，Day 08 尚未整项完成。
+
+- 2026-11-03：用户授权直接创建 document_chunks 表。已新增并执行 `docs/sql/02-create-document-chunks.sql`，psql 实测六字段、主键、(document_id, chunk_index) 唯一约束、页码/序号/文本校验和引用 documents 的 ON DELETE CASCADE 外键正确。回滚事务中实测重复序号、不存在的文档、0 页码均被拒绝，删除本次临时文档后片段被级联删除；事务已回滚，未保留测试数据。结合此前数据库连接与 vector 扩展验收，Day 08 已完成并勾选。向量字段待 Embedding 模型及维度确定后添加；当前设计按页切分，一片段对应一页。
+- 下一步先完成 Day 08 Git 收尾（当前建表脚本、Compose、数据库连接等尚未提交），再教学 Day 09 PDF 上传。用户说“下一步”时按小步教学；明确要求“你来做”时可代为执行当前步骤。继续遵守不使用 Computer Use 的要求。
+
+- 2026-11-03：用户要求“直接完成到今天的任务”，按今天对应 Day 13 执行 Day 09–13，并授权整理本阶段提交。询问 Embedding 偏好后未收到选择，在给出默认方案并留出回复时间后采用本机 Ollama，不依赖新增 API Key；通过 Compose 官方镜像启动 CPU 版服务、下载 bge-m3（约 1.2GB），当前 Ollama 0.40.14、模型 ID 790764642607。未使用 Computer Use，未请求收费聊天模型。
+- 已实现 DocumentController/Service/Repository：PDF multipart 上传、类型/大小/文件头/结构校验、UUID 文件存储、元数据列表/详情；PDFBox 3.0.8 按页提取并保留原始页码，处理损坏/加密/无文本；600 Unicode 码点、100 重叠按页切分，保存页内起止偏移。Flyway V1/V2 接管并增量迁移现有表，支持新空数据库；以后用迁移管理结构，不要反复执行 docs/sql 原始脚本。
+- 已实现本地 Ollama Embed 批处理、响应数量/维度/有限非零值检查、120 秒超时、网络/429/5xx 有限重试；全部向量准备好后事务写入，失败回到 PARSED 可重试。PostgreSQL 使用 pgvector 精确余弦 Top-K；返回真实文档/文件名/页码/原文/分数，按模型及维度过滤，可指定 documentIds（省略为全部 READY，空数组为空）。暂无身份授权隔离。
+- 实际验收：最终 Maven package 30 tests、0 failures、0 errors、0 skipped；其中 7 项 API 集成测试使用真实 PostgreSQL，Embedding 异常测试使用替身。IDEA Build 通过，无编译警告；JDK 24.0.2 运行、release 21 编译，仍未验收 JDK 21 运行。三份可复现自生成 PDF 保存在 evaluation/fixtures，每份 3 页（第 2 页空白），真实上传解析后各 2 片段并全部生成 1024 维向量；三个中文查询均命中预期原文与正确页码，真实上传超限 413、伪 PDF 415、检索范围校验通过。完整结果 evaluation/results/Day09-13-smoke.json，运行脚本 evaluation/smoke_ingestion.py；结果只代表小样本功能测试，不声称准确率或性能提升。
+- 已更新 README、.env.example、Day09-13 验收记录及计划勾选；本机 .env 和 BackendApplication-local 密钥配置仍被 Git 忽略。后端已用该配置在 8080 启动，数据库和 Ollama 正在运行，三份 READY 演示文档留存。Day 09–13 已完成；Day 14 未完成，下一步是删除原文件/向量清理及摄取闭环。无 OCR、后台处理/崩溃恢复、前端、用户鉴权、RAG 生成或固定集评测；不要把这些写为已实现。
