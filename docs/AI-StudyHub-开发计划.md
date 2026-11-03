@@ -29,27 +29,29 @@
 
 ## W1｜Spring Boot 与大模型流式聊天（10/22–10/28）
 
-- [ ] **Day 01 · 10/22｜初始化后端项目**  
+- [x] **Day 01 · 10/22｜初始化后端项目**
   任务：检查 JDK 21、IDEA、Maven、Git；使用 Spring Initializr 初始化 Spring Boot 项目；设置 Git 仓库。  
   验收：应用启动、`/actuator/health` 返回 `UP`，完成首个 Commit。
-- [ ] **Day 02 · 10/23｜Spring Boot REST 接口**  
+- [x] **Day 02 · 10/23｜Spring Boot REST 接口**
   任务：认识 Controller、Service、DTO 与依赖注入；实现 `/api/health` 等最小 REST 接口。  
   验收：接口可返回结构化 JSON，能解释各层职责。
-- [ ] **Day 03 · 10/24｜DeepSeek API 接入**  
+- [x] **Day 03 · 10/24｜DeepSeek API 接入**
   任务：确认所用 Spring AI 版本与 DeepSeek Starter 的兼容性；以环境变量配置 API Key；用 ChatClient 调用模型。  
   验收：Postman/HTTP 客户端能拿到模型回答，密钥未提交仓库。
-- [ ] **Day 04 · 10/25｜Prompt 与模型参数**  
+- [x] **Day 04 · 10/25｜Prompt 与模型参数**
   任务：学习 System/User Prompt、Temperature、Token、上下文窗口；完善请求 DTO。  
   验收：对比至少两种 Prompt 的输出并记录差异。
 - [x] **Day 05 · 10/26｜SSE 流式响应**
   任务：学习 Reactor Flux / SSE；建立服务端流式聊天接口。  
   验收：客户端逐段收到模型输出，非整段等待。
-- [x] **Day 06 · 10/27｜多轮会话**  
+- [x] **Day 06 · 10/27｜多轮会话**
   任务：增加 `conversationId` 和简单聊天上下文管理，限制消息历史长度。  
   验收：连续追问正确利用前文，不同会话不会串话。
-- [ ] **Day 07 · 10/28｜本周验收**  
+- [x] **Day 07 · 10/28｜本周验收**
   任务：补异常处理、日志、基础 API 测试和运行说明。  
   验收：演示发送问题、流式回答、多轮追问和异常提示。
+
+> W1 于 2026-11-03 收尾：Day 01–04 依据此前用户实测及 Prompt 记录补勾，Day 05/06 已有真实模型验收；Day 07 新增 14 项自动化测试全部通过。此次使用 JDK 24.0.2、编译目标 release 21，未新增 JDK 21 运行验收，也未重新请求真实模型。详细证据和限制见 [第一周验收](第一周验收.md)。
 
 ## W2｜文档摄取与向量检索（10/29–11/04）
 

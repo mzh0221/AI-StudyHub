@@ -9,3 +9,8 @@ spring:
         thinking:
           type: disabled
         temperature: 1.2
+
+# Spring AI 的流式聚合器会默认打印上游异常正文；应用层已记录脱敏错误类型。
+logging:
+  level:
+    org.springframework.ai.chat.model.MessageAggregator: OFF
