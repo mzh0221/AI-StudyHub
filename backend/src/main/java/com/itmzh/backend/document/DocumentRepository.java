@@ -21,9 +21,25 @@ public class DocumentRepository {
 
     public DocumentRepository(NamedParameterJdbcTemplate jdbc) { this.jdbc = jdbc; }
 
-    public void insert(UUID id, String filename, long size, String path) {
-        jdbc.update("INSERT INTO documents(id,filename,file_size,storage_path) VALUES(:id,:name,:size,:path)",
-                Map.of("id", id, "name", filename, "size", size, "path", path));
+    @Transactional
+    public void saveAgentRun(UUID id,String conversationId,String documentIds,String message,String answer,String status,String executions) {
+        var params=new HashMap<String,Object>();
+        params.put("id",id);params.put("conversation",conversationId);params.put("scope",documentIds);
+        params.put("message",message);params.put("answer",answer);params.put("status",status);params.put("executions",executions);
+        jdbc.update("INSERT INTO agent_runs(id,conversation_id,document_ids,user_message,answer,status,executions) VALUES(:id,:conversation,CAST(:scope AS jsonb),:message,:answer,:status,CAST(:executions AS jsonb))",params);
+        jdbc.update("DELETE FROM agent_runs WHERE id IN (SELECT id FROM agent_runs ORDER BY created_at DESC,id OFFSET 2000)",Map.of());
+    }
+    public Optional<String> agentRun(UUID id) {
+        return jdbc.query("SELECT json_build_object('id',id,'conversationId',conversation_id,'documentIds',document_ids,'message',user_message,'answer',answer,'status',status,'executions',executions,'createdAt',created_at)::text FROM agent_runs WHERE id=:id",Map.of("id",id),(rs,n)->rs.getString(1)).stream().findFirst();
+    }
+
+    public int recoverInterruptedJobs() {
+        return jdbc.update("UPDATE documents SET status=CASE WHEN status='EMBEDDING' THEN 'PARSED' ELSE 'FAILED' END,error_code='INTERRUPTED' WHERE status IN ('PROCESSING','EMBEDDING')",Map.of());
+    }
+
+    public void insert(UUID id, String filename, long size, String path, UUID folderId) {
+        var params=new HashMap<String,Object>();params.put("id",id);params.put("name",filename);params.put("size",size);params.put("path",path);params.put("folder",folderId);
+        jdbc.update("INSERT INTO documents(id,filename,file_size,storage_path,folder_id) VALUES(:id,:name,:size,:path,:folder)",params);
     }
 
     public Optional<StoredDocument> find(UUID id) {
@@ -34,6 +50,14 @@ public class DocumentRepository {
     public List<DocumentView> list(int limit, int offset) {
         return jdbc.query(DOCUMENT_SELECT + " ORDER BY d.created_at DESC, d.id LIMIT :limit OFFSET :offset",
                 Map.of("limit", limit, "offset", offset), (rs, row) -> view(rs));
+    }
+
+    public List<UUID> lockDocuments(List<UUID> ids) {
+        return jdbc.query("SELECT id FROM documents WHERE id IN (:ids) ORDER BY id FOR UPDATE",Map.of("ids",ids),(rs,n)->rs.getObject("id",UUID.class));
+    }
+    public void moveDocuments(List<UUID> ids,UUID folderId) {
+        var params=new HashMap<String,Object>();params.put("ids",ids);params.put("folder",folderId);
+        jdbc.update("UPDATE documents SET folder_id=:folder WHERE id IN (:ids)",params);
     }
 
     public boolean claimProcessing(UUID id) {
@@ -59,7 +83,8 @@ public class DocumentRepository {
         jdbc.update("DELETE FROM document_chunks WHERE document_id=:id", Map.of("id", documentId));
         var batch = chunks.stream().map(c -> Map.<String,Object>of("id", UUID.randomUUID(), "doc", documentId,
                 "index", c.chunkIndex(), "page", c.pageNumber(), "start", c.startOffset(),
-                "end", c.endOffset(), "content", c.content())).toArray(Map[]::new);
+                "end", c.endOffset(), "content", c.content())).map(org.springframework.jdbc.core.namedparam.MapSqlParameterSource::new)
+                .toArray(org.springframework.jdbc.core.namedparam.SqlParameterSource[]::new);
         jdbc.batchUpdate("""
                 INSERT INTO document_chunks(id,document_id,chunk_index,page_number,start_offset,end_offset,content)
                 VALUES(:id,:doc,:index,:page,:start,:end,:content)
@@ -74,6 +99,11 @@ public class DocumentRepository {
                        embedding IS NOT NULL AS embedded
                 FROM document_chunks WHERE document_id=:id ORDER BY chunk_index LIMIT :limit OFFSET :offset
                 """, Map.of("id", documentId, "limit", limit, "offset", offset), chunkMapper());
+    }
+
+    public List<ChunkView> locationChunks(UUID documentId,int location) {
+        return jdbc.query("SELECT *,embedding IS NOT NULL AS embedded FROM document_chunks WHERE document_id=:id AND page_number=:location ORDER BY start_offset,chunk_index",
+            Map.of("id",documentId,"location",location),chunkMapper());
     }
 
     @Transactional
@@ -110,14 +140,21 @@ public class DocumentRepository {
                         rs.getString("content"), rs.getDouble("score")));
     }
 
+    public boolean claimDeletion(UUID id) {
+        return jdbc.update("UPDATE documents SET status='DELETING' WHERE id=:id AND status NOT IN ('PROCESSING','EMBEDDING')", Map.of("id", id)) == 1;
+    }
+
+    @Transactional
     public void delete(UUID id) {
+        jdbc.update("DELETE FROM agent_runs WHERE document_ids='null'::jsonb OR document_ids @> CAST(:scope AS jsonb) OR executions::text LIKE :needle",
+            Map.of("scope","[\""+id+"\"]","needle","%"+id+"%"));
         jdbc.update("DELETE FROM documents WHERE id=:id", Map.of("id", id));
     }
 
     private DocumentView view(ResultSet rs) throws SQLException {
         return new DocumentView(rs.getObject("id", UUID.class), rs.getString("filename"),
                 rs.getLong("file_size"), rs.getString("status"), rs.getInt("page_count"),
-                rs.getLong("chunk_count"), rs.getString("error_code"), rs.getObject("created_at", OffsetDateTime.class));
+                rs.getLong("chunk_count"), rs.getString("error_code"), rs.getObject("created_at", OffsetDateTime.class), rs.getObject("folder_id",UUID.class));
     }
     private RowMapper<ChunkView> chunkMapper() {
         return (rs, row) -> new ChunkView(rs.getObject("id", UUID.class), rs.getObject("document_id", UUID.class),

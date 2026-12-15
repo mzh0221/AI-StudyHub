@@ -1,0 +1,81 @@
+{
+  "verifiedAt": "2026-11-09T11:57:19.549059+00:00",
+  "backend": {
+    "tests": 91,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "tests": 46,
+    "passed": 46,
+    "domComponentTests": 18,
+    "typescript": true,
+    "productionBuild": true
+  },
+  "python": {
+    "tests": 6,
+    "passed": 6
+  },
+  "method": [
+    "source review",
+    "real HTTP reads of existing local services",
+    "Vue SFC interaction tests using jsdom",
+    "unit/security cases",
+    "full Maven integration verify",
+    "TypeScript and Vite production build"
+  ],
+  "experienceChecks": [
+    "readable Markdown and trusted inline citations",
+    "parallel source reader with quote highlight",
+    "preview failure keeps original quote and file link",
+    "answer choices before grading and per-message practice progress",
+    "independent conversation drafts",
+    "folder subtree scope filtering and bounded batch selection",
+    "drag upload with per-file failures",
+    "retry existing upload without duplicate file creation",
+    "cancel waiting files",
+    "clear empty filters",
+    "conversation deletion confirmation",
+    "copy/export question answer quiz and source provenance",
+    "reading scroll position preserved during streaming",
+    "failed request retry keeps original question and scope"
+  ],
+  "httpChecks": {
+    "http://127.0.0.1:8080/api/health": {
+      "status": 200,
+      "milliseconds": 47,
+      "contentType": "application/json"
+    },
+    "http://127.0.0.1:5173/": {
+      "status": 200,
+      "milliseconds": 56,
+      "contentType": "text/html"
+    },
+    "http://127.0.0.1:5173/api/health": {
+      "status": 200,
+      "milliseconds": 58,
+      "contentType": "application/json"
+    },
+    "http://127.0.0.1:8080/api/documents?limit=100": {
+      "status": 200,
+      "milliseconds": 65,
+      "contentType": "application/json",
+      "documentCount": 4,
+      "statuses": {
+        "READY": 4
+      },
+      "excerptStatus": 404
+    }
+  },
+  "frontendLatestModulesServed": true,
+  "referenceProducts": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features/",
+    "https://www.chatpdf.com/"
+  ],
+  "browserVisualQA": false,
+  "liveModelRequests": false,
+  "existingServiceProcesses": "left running",
+  "runtimeNote": "Current 8080 service returned 404 for the excerpt endpoint. Frontend provides source quote/original-file fallback; restart latest backend for full preview."
+}

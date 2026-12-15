@@ -1,0 +1,51 @@
+# 与 compose.yaml 合并使用；只公开本机 8088，数据库/模型仍仅绑定回环地址。
+services:
+  db:
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U studyhub -d studyhub']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  ollama:
+    restart: unless-stopped
+  model-init:
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-bge-m3}
+    entrypoint: [/bin/sh, -c]
+    command: ['until ollama list >/dev/null 2>&1; do sleep 2; done; ollama pull "$${EMBEDDING_MODEL:-bge-m3}"']
+    depends_on: [ollama]
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: jdbc:postgresql://db:5432/studyhub
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?请配置数据库密码}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:?请配置模型密钥}
+      OLLAMA_BASE_URL: http://ollama:11434
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-bge-m3}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-1024}
+      STUDYHUB_UPLOAD_DIRECTORY: /app/data/uploads
+      OCR_ENABLED: ${OCR_ENABLED:-true}
+      OCR_LANGUAGES: ${OCR_LANGUAGES:-chi_sim+eng}
+    volumes:
+      - studyhub_uploads:/app/data/uploads
+    depends_on:
+      db: {condition: service_healthy}
+      model-init: {condition: service_completed_successfully}
+    healthcheck:
+      test: [CMD-SHELL, 'wget -q -O /dev/null http://127.0.0.1:8080/actuator/health || exit 1']
+      interval: 20s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+  web:
+    build: ./frontend
+    restart: unless-stopped
+    ports: ['127.0.0.1:8088:80']
+    depends_on:
+      backend: {condition: service_healthy}
+volumes:
+  studyhub_uploads:

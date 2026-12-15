@@ -44,7 +44,7 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
     protected ResponseEntity<Object> handleMaxUploadSizeExceededException(
             MaxUploadSizeExceededException exception, HttpHeaders headers,
             HttpStatusCode status, WebRequest request) {
-        return json(HttpStatus.CONTENT_TOO_LARGE, "FILE_TOO_LARGE", "PDF 文件超过大小限制");
+        return json(HttpStatus.CONTENT_TOO_LARGE, "FILE_TOO_LARGE", "文件超过大小限制");
     }
 
     @ExceptionHandler(ChatServiceException.class)

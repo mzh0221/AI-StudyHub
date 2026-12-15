@@ -1,0 +1,9 @@
+export type DocumentItem={id:string;filename:string;status:string;pageCount:number;chunkCount:number;fileSize:number;errorCode:string|null;folderId:string|null;createdAt:string}
+export type Folder={id:string;name:string;parentId:string|null;documentCount:number;readyCount:number;createdAt:string}
+export type Source={id:string;source:{documentId:string;filename:string;pageNumber:number;content:string;score:number;locationLabel?:string}}
+export type Question={question:string;options:string[];answerIndex:number;explanation:string;citationId:string}
+export type Quiz={questions:Question[]}
+export type ToolResult={executionIndex:number;tool:string;sources:Source[];quiz?:Quiz}
+export type PracticeState={answers:Record<number,number>;submitted:boolean;revealed?:boolean}
+export type Message={id:string;role:'user'|'assistant';text:string;sources?:Source[];quiz?:Quiz;toolResults?:ToolResult[];refused?:boolean;failed?:boolean;request?:{text:string;action:'ask'|'quiz'|'review'};practice?:Record<string,PracticeState>}
+export type Session={id:string;title:string;kind:'documents'|'general';documentIds:string[];messages:Message[];updatedAt:number;draft?:string}

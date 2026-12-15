@@ -1,0 +1,22 @@
+{
+  "backendPort": 8080,
+  "frontendPort": 5173,
+  "releasedPort": 8081,
+  "checks": {
+    "localConfigAndCredentialsPreserved": true,
+    "databaseBackupReadable": true,
+    "backend8080Health": true,
+    "allExistingFilesReadableAndUnchanged": true,
+    "frontendProxy8080": true,
+    "duplicateStartPrevented": true,
+    "backendStoppedForIdea": true,
+    "port8081Released": true
+  },
+  "modelCalls": 0,
+  "existingDocumentCount": 4,
+  "backendTests": 68,
+  "frontendTests": 12,
+  "pythonTests": 6,
+  "productionBuild": true,
+  "typescript": true
+}

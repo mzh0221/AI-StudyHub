@@ -1,0 +1,390 @@
+{
+  "model": "bge-m3",
+  "kind": "offline exact cosine over synthetic corpus; six short pages do not distinguish realistic chunk sizes",
+  "configs": [
+    {
+      "chunkSize": 600,
+      "overlap": 100,
+      "chunkCount": 6,
+      "embeddingSeconds": 0.20679916700464673,
+      "Recall@5": 1.0,
+      "MRR": 0.9791666666666666,
+      "chunks": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "content": "Dependency injection supplies dependencies through constructors.\n"
+        },
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "content": "Spring manages components as beans.\n"
+        },
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "content": "PostgreSQL stores relational data.\n"
+        },
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "content": "The pgvector extension supports vector similarity search.\n"
+        },
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "content": "The Moon orbits Earth.\n"
+        },
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "content": "Mars is a planet in the solar system.\n"
+        }
+      ],
+      "results": [
+        {
+          "id": "q01",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q02",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q03",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q04",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q05",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q06",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q07",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q08",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q09",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q10",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q11",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q12",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q13",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q14",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q15",
+          "recallAt5": 1.0,
+          "reciprocalRank": 0.5
+        },
+        {
+          "id": "q16",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q17",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q18",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q19",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q20",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q21",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q22",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q23",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q24",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q25",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q26",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q27",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q28",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q29",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q30",
+          "recallAt5": null,
+          "reciprocalRank": null
+        }
+      ]
+    },
+    {
+      "chunkSize": 300,
+      "overlap": 50,
+      "chunkCount": 6,
+      "embeddingSeconds": 0.1507614169968292,
+      "Recall@5": 1.0,
+      "MRR": 0.9791666666666666,
+      "chunks": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "content": "Dependency injection supplies dependencies through constructors.\n"
+        },
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "content": "Spring manages components as beans.\n"
+        },
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "content": "PostgreSQL stores relational data.\n"
+        },
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "content": "The pgvector extension supports vector similarity search.\n"
+        },
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "content": "The Moon orbits Earth.\n"
+        },
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "content": "Mars is a planet in the solar system.\n"
+        }
+      ],
+      "results": [
+        {
+          "id": "q01",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q02",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q03",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q04",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q05",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q06",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q07",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q08",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q09",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q10",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q11",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q12",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q13",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q14",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q15",
+          "recallAt5": 1.0,
+          "reciprocalRank": 0.5
+        },
+        {
+          "id": "q16",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q17",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q18",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q19",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q20",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q21",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q22",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q23",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q24",
+          "recallAt5": 1.0,
+          "reciprocalRank": 1.0
+        },
+        {
+          "id": "q25",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q26",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q27",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q28",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q29",
+          "recallAt5": null,
+          "reciprocalRank": null
+        },
+        {
+          "id": "q30",
+          "recallAt5": null,
+          "reciprocalRank": null
+        }
+      ]
+    }
+  ]
+}

@@ -21,7 +21,7 @@ import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
-@SpringBootTest(properties = "spring.ai.deepseek.api-key=test-only-not-a-real-key")
+@SpringBootTest(properties = {"spring.ai.deepseek.api-key=test-only-not-a-real-key"})
 @AutoConfigureMockMvc
 @EnabledIfSystemProperty(named = "studyhub.integration", matches = "true")
 class DocumentIntegrationTests {
@@ -155,6 +155,33 @@ class DocumentIntegrationTests {
                 "UPDATE document_chunks SET embedding='[1,0,0]'::vector,embedding_model='m',embedding_dimensions=NULL WHERE document_id=?", id));
         assertThrows(org.springframework.dao.DataIntegrityViolationException.class, () -> jdbc.update(
                 "UPDATE document_chunks SET embedding='[1,0,0]'::vector,embedding_model='m',embedding_dimensions=4 WHERE document_id=?", id));
+    }
+
+    @Test void deletingRemovesFileChunksAndSearchResults() throws Exception {
+        UUID id=upload("delete.pdf","document for deletion");process(id);embed(id);
+        Path file=Path.of(repository.find(id).orElseThrow().storagePath());
+        UUID runId=UUID.randomUUID();
+        repository.saveAgentRun(runId,"delete-history","[\""+id+"\"]","q","a","COMPLETED","[]");
+        mvc.perform(delete("/api/documents/{id}",id)).andExpect(status().isNoContent());
+        assertFalse(Files.exists(file));assertTrue(repository.find(id).isEmpty());
+        assertTrue(repository.agentRun(runId).isEmpty());
+        assertTrue(repository.chunks(id,100,0).isEmpty());
+        assertTrue(repository.search(new float[]{1,0,0},"integration-test",3,5,List.of(id)).isEmpty());
+    }
+    @Test void cannotDeleteDocumentWhileProcessing() throws Exception {
+        UUID id=upload("busy-delete.pdf","busy document");repository.claimProcessing(id);
+        mvc.perform(delete("/api/documents/{id}",id)).andExpect(status().isConflict());
+        assertTrue(repository.find(id).isPresent());
+    }
+
+    @Test void agentExecutionHistoryPersistsStructuredResults() {
+        UUID id=UUID.randomUUID();
+        try {
+            repository.saveAgentRun(id,"test-conversation","[]","test question","test answer","COMPLETED","[{\"tool\":\"searchDocuments\",\"result\":[]}]");
+            var history=json.readTree(repository.agentRun(id).orElseThrow());
+            assertEquals("test-conversation",history.get("conversationId").asString());
+            assertEquals("searchDocuments",history.get("executions").get(0).get("tool").asString());
+        } finally {jdbc.update("DELETE FROM agent_runs WHERE id=?",id);}
     }
 
     @Test void apiValidatesIdsAndSearchBounds() throws Exception {

@@ -9,10 +9,10 @@ public final class DocumentData {
     private DocumentData() { }
 
     public record DocumentView(UUID id, String filename, long fileSize, String status,
-                               int pageCount, long chunkCount, String errorCode, OffsetDateTime createdAt) { }
+                               int pageCount, long chunkCount, String errorCode, OffsetDateTime createdAt, UUID folderId) { }
     public record StoredDocument(DocumentView view, String storagePath) { }
     public record PageText(int pageNumber, String text) { }
-    public record ParsedPdf(int pageCount, List<PageText> pages) { }
+    public record ParsedDocument(int pageCount, List<PageText> pages) { }
     public record ChunkDraft(int chunkIndex, int pageNumber, int startOffset, int endOffset, String content) { }
     public record ChunkView(UUID id, UUID documentId, int chunkIndex, int pageNumber,
                             int startOffset, int endOffset, String content, boolean embedded) { }
@@ -21,6 +21,11 @@ public final class DocumentData {
                                 @Min(1) @Max(20) Integer topK,
                                 @Size(max = 100) List<@NotNull UUID> documentIds) { }
     public record SearchHit(UUID chunkId, UUID documentId, String filename, int pageNumber,
-                            int chunkIndex, String content, double score) { }
+                            int chunkIndex, String content, double score) {
+        @com.fasterxml.jackson.annotation.JsonProperty("locationLabel")
+        public String locationLabel(){try{return DocumentFormat.fromFilename(filename).locationLabel(pageNumber);}
+            catch(DocumentError e){return "位置 "+pageNumber;}}
+    }
+    public record Excerpt(UUID documentId,String filename,int location,int totalLocations,String locationLabel,String text) { }
     public record SearchResponse(String query, String model, List<SearchHit> hits) { }
 }

@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-06",
+  "backend": {
+    "tests": 56,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "tests": 9,
+    "passed": 9,
+    "typescript": true,
+    "productionBuild": true
+  },
+  "python": {
+    "tests": 2,
+    "passed": 2
+  },
+  "directMavenWithNonemptyAccessToken": {
+    "tests": 25,
+    "failures": 0
+  },
+  "realHttpPathChecks": [
+    {
+      "contextPath": "/studyhub",
+      "path": "/api/documents",
+      "withoutToken": 401,
+      "wrongToken": 401,
+      "validToken": 200
+    },
+    {
+      "contextPath": "/studyhub",
+      "path": "/api;x/documents",
+      "withoutToken": 401,
+      "wrongToken": 401,
+      "validToken": 200
+    },
+    {
+      "contextPath": "/studyhub",
+      "path": "/api;x=1/documents;v=2",
+      "withoutToken": 401,
+      "wrongToken": 401,
+      "validToken": 200
+    },
+    {
+      "contextPath": "/studyhub",
+      "path": "/%61pi/documents",
+      "withoutToken": 401,
+      "wrongToken": 401,
+      "validToken": 200
+    },
+    {
+      "contextPath": "/studyhub",
+      "path": "/api/%64ocuments",
+      "withoutToken": 401,
+      "wrongToken": 401,
+      "validToken": 200
+    },
+    {
+      "path": "/api/health",
+      "publicStatus": 200
+    },
+    {
+      "path": "/api;x/health;v=1",
+      "publicStatus": 200
+    }
+  ],
+  "modelRequests": 0,
+  "browserVisualQA": false,
+  "runtime": "JDK24.0.2; release21",
+  "original8080Service": "unchanged"
+}

@@ -1,9 +1,12 @@
+server:
+  port: ${SERVER_PORT:8080}
+
 spring:
   application:
     name: backend
   datasource:
-    url: jdbc:postgresql://127.0.0.1:5432/studyhub
-    username: studyhub
+    url: ${DATABASE_URL:jdbc:postgresql://127.0.0.1:5432/studyhub}
+    username: ${POSTGRES_USER:studyhub}
     password: ${POSTGRES_PASSWORD}
   flyway:
     baseline-on-migrate: true
@@ -12,7 +15,16 @@ spring:
     multipart:
       max-file-size: 10MB
       max-request-size: 11MB
+  http:
+    clients:
+      connect-timeout: 10s
+      read-timeout: 120s
   ai:
+    tools:
+      throw-exception-on-error: true
+      limits:
+        max-total-tool-calls: 4
+        max-calls-per-tool-default: 4
     deepseek:
       api-key: ${DEEPSEEK_API_KEY}
       chat:
@@ -25,16 +37,31 @@ spring:
 logging:
   level:
     org.springframework.ai.chat.model.MessageAggregator: OFF
+    org.apache.poi: OFF
 
 studyhub:
+  rag:
+    min-score: ${RAG_MIN_SCORE:0.45}
   documents:
     storage-directory: ${STUDYHUB_UPLOAD_DIRECTORY:data/uploads}
     max-bytes: 10485760
     max-pages: 200
+    max-word-blocks: 5000
     max-characters: 2000000
-    chunk-size: 600
-    overlap: 100
+    chunk-size: ${CHUNK_SIZE:600}
+    overlap: ${CHUNK_OVERLAP:100}
     max-chunks: 5000
+  ocr:
+    enabled: ${OCR_ENABLED:true}
+    command: ${OCR_COMMAND:tesseract}
+    languages: ${OCR_LANGUAGES:chi_sim+eng}
+    tessdata-directory: ${OCR_TESSDATA_DIRECTORY:}
+    dpi: 240
+    page-timeout-seconds: 30
+    document-timeout-seconds: 300
+    max-pages: 100
+    max-pixels: 12000000
+    max-output-bytes: 1048576
   embedding:
     base-url: ${OLLAMA_BASE_URL:http://127.0.0.1:11434}
     model: ${EMBEDDING_MODEL:bge-m3}

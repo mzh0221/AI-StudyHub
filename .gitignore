@@ -5,8 +5,22 @@
 
 # 本机 IDEA 配置含环境变量，不提交
 .run/BackendApplication.local.run.xml
+.run/BackendApplication-local.run.xml
 
 # 上传文件与本地验收产物
 /backend/data/
 /data/
 __pycache__/
+
+/frontend/node_modules/
+/frontend/dist/
+/coverage/
+/package-lock.json
+/backups/
+
+# 本机IDE与笔记缓存；保留本机文件，不提交
+.idea/
+.obsidian/
+# 临时文件与运行日志
+/tmp/
+*.log

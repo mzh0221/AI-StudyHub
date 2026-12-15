@@ -20,15 +20,37 @@ public class DocumentController {
 
     @PostMapping(value = "/documents", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     @ResponseStatus(HttpStatus.CREATED)
-    public DocumentView upload(@RequestParam("file") MultipartFile file) { return service.upload(file); }
+    public DocumentView upload(@RequestParam("file") MultipartFile file,@RequestParam(required=false) UUID folderId) { return service.upload(file,folderId); }
 
     @GetMapping("/documents")
     public List<DocumentView> list(@RequestParam(defaultValue = "20") @Min(1) @Max(100) int limit,
                                    @RequestParam(defaultValue = "0") @Min(0) int offset) {
         return service.list(limit, offset);
     }
+    @PatchMapping("/documents/folder")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void move(@Valid @RequestBody com.itmzh.backend.folder.FolderData.MoveDocuments body){service.moveDocuments(body);}
+
     @GetMapping("/documents/{id}")
     public DocumentView get(@PathVariable UUID id) { return service.get(id); }
+
+    @DeleteMapping("/documents/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void delete(@PathVariable UUID id) { service.delete(id); }
+
+    @GetMapping("/documents/{id}/file")
+    public org.springframework.http.ResponseEntity<org.springframework.core.io.Resource> file(@PathVariable UUID id) {
+        var resource = new org.springframework.core.io.FileSystemResource(service.filePath(id));
+        if (!resource.exists()) return org.springframework.http.ResponseEntity.notFound().build();
+        var doc=service.get(id);var format=DocumentFormat.fromFilename(doc.filename());
+        var disposition=(format==DocumentFormat.PDF?org.springframework.http.ContentDisposition.inline():org.springframework.http.ContentDisposition.attachment())
+            .filename(doc.filename(),java.nio.charset.StandardCharsets.UTF_8).build();
+        return org.springframework.http.ResponseEntity.ok().contentType(MediaType.parseMediaType(format.mediaType()))
+            .header("Content-Disposition",disposition.toString()).body(resource);
+    }
+
+    @GetMapping("/documents/{id}/excerpt")
+    public Excerpt excerpt(@PathVariable UUID id,@RequestParam(defaultValue="1") @Min(1) int location){return service.excerpt(id,location);}
 
     @PostMapping("/documents/{id}/process")
     public DocumentView process(@PathVariable UUID id) { return service.process(id); }

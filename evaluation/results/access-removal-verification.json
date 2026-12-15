@@ -1,0 +1,16 @@
+{
+  "accessCredentialRequired": false,
+  "checks": {
+    "/api/documents": 200,
+    "/api;x/documents": 200,
+    "/%61pi/documents": 200,
+    "oldAccessFilterClassRemoved": true
+  },
+  "modelCalls": 0,
+  "composeWithoutAccessToken": true,
+  "backendTests": 68,
+  "frontendTests": 12,
+  "pythonTests": 2,
+  "typescript": true,
+  "productionBuild": true
+}

@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-11-06T17:38:13.738352+00:00",
+  "existingDocumentCount": 4,
+  "checks": {
+    "hierarchyRenameCycleAndNonemptyDelete": true,
+    "uploadMoveUnfileAndOriginalFile": true,
+    "viteFolderProxy": true,
+    "existingDocumentsAndFoldersUnchanged": true
+  },
+  "fixtureCleanup": true,
+  "modelRequests": false
+}

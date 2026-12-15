@@ -1,0 +1,1079 @@
+{
+  "kind": "synthetic local acceptance, not a general quality benchmark",
+  "documents": [
+    {
+      "id": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+      "filename": "java-notes.pdf",
+      "fileSize": 1092,
+      "status": "UPLOADED",
+      "pageCount": 0,
+      "chunkCount": 0,
+      "errorCode": null,
+      "createdAt": "2026-11-06T02:01:49.849873Z"
+    },
+    {
+      "id": "557e6496-005e-4936-b3d3-5c69fb704298",
+      "filename": "postgres-notes.pdf",
+      "fileSize": 1087,
+      "status": "UPLOADED",
+      "pageCount": 0,
+      "chunkCount": 0,
+      "errorCode": null,
+      "createdAt": "2026-11-06T02:01:51.72769Z"
+    },
+    {
+      "id": "715068a5-0631-4ac8-a874-74a28499c141",
+      "filename": "astronomy-notes.pdf",
+      "fileSize": 1061,
+      "status": "UPLOADED",
+      "pageCount": 0,
+      "chunkCount": 0,
+      "errorCode": null,
+      "createdAt": "2026-11-06T02:01:51.808736Z"
+    }
+  ],
+  "rag": [
+    {
+      "query": "依赖注入是什么？",
+      "expectedFile": "java-notes.pdf",
+      "seconds": 3.133,
+      "answer": "资料中仅提到：依赖注入通过构造函数提供依赖 [S1]。除此之外，资料未给出更完整的定义，无法进一步说明。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "Dependency injection supplies dependencies through constructors.\n",
+            "score": 0.6826699101115138
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 3103,
+      "inputTokens": 100,
+      "outputTokens": 28
+    },
+    {
+      "query": "构造方法注入有什么作用？",
+      "expectedFile": "java-notes.pdf",
+      "seconds": 1.186,
+      "answer": "构造方法注入通过构造方法提供依赖。[S1]",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "Dependency injection supplies dependencies through constructors.\n",
+            "score": 0.6056330980549253
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1160,
+      "inputTokens": 102,
+      "outputTokens": 12
+    },
+    {
+      "query": "Spring 容器如何管理对象？",
+      "expectedFile": "java-notes.pdf",
+      "seconds": 1.031,
+      "answer": "Spring 将组件作为 bean 管理。[S1]",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Spring manages components as beans.\n",
+            "score": 0.6391366173380986
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "Dependency injection supplies dependencies through constructors.\n",
+            "score": 0.4625872187056559
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1023,
+      "inputTokens": 131,
+      "outputTokens": 12
+    },
+    {
+      "query": "Java 里如何通过构造方法获得依赖？",
+      "expectedFile": "java-notes.pdf",
+      "seconds": 1.434,
+      "answer": "根据资料，依赖注入会通过构造方法提供依赖，因此 Java 中可通过构造方法获得依赖 [S1]。资料还提到 Spring 将组件作为 bean 管理 [S2]，但未进一步说明通过构造方法获得依赖的具体写法。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "Dependency injection supplies dependencies through constructors.\n",
+            "score": 0.6573367323078685
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Spring manages components as beans.\n",
+            "score": 0.45848682275336006
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1425,
+      "inputTokens": 134,
+      "outputTokens": 52
+    },
+    {
+      "query": "解释 dependency injection。",
+      "expectedFile": "java-notes.pdf",
+      "seconds": 1.114,
+      "answer": "根据资料，依赖注入通过构造函数提供依赖 [S1]。资料未进一步说明其定义、类型或优点，无法详细解释。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+            "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+            "filename": "java-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "Dependency injection supplies dependencies through constructors.\n",
+            "score": 0.8069635148666209
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1107,
+      "inputTokens": 100,
+      "outputTokens": 28
+    },
+    {
+      "query": "pgvector 有什么用途？",
+      "expectedFile": "postgres-notes.pdf",
+      "seconds": 0.869,
+      "answer": "pgvector 扩展支持向量相似度搜索 [S1]。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "d6201e93-78bf-462a-9cdd-6b000a5a821b",
+            "documentId": "557e6496-005e-4936-b3d3-5c69fb704298",
+            "filename": "postgres-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "The pgvector extension supports vector similarity search.\n",
+            "score": 0.6411995605586521
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 861,
+      "inputTokens": 103,
+      "outputTokens": 13
+    },
+    {
+      "query": "PostgreSQL 怎样进行相似度检索？",
+      "expectedFile": "postgres-notes.pdf",
+      "seconds": 1.021,
+      "answer": "资料不足。现有证据只说明 pgvector 扩展支持向量相似度检索 [S1]，但没有说明在 PostgreSQL 中进行相似度检索的具体步骤或用法。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "d6201e93-78bf-462a-9cdd-6b000a5a821b",
+            "documentId": "557e6496-005e-4936-b3d3-5c69fb704298",
+            "filename": "postgres-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "The pgvector extension supports vector similarity search.\n",
+            "score": 0.6571891537583955
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "258f336a-b961-4672-8350-f81073febfae",
+            "documentId": "557e6496-005e-4936-b3d3-5c69fb704298",
+            "filename": "postgres-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "PostgreSQL stores relational data.\n",
+            "score": 0.6232099394739433
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1013,
+      "inputTokens": 135,
+      "outputTokens": 34
+    },
+    {
+      "query": "向量扩展叫什么？",
+      "expectedFile": "postgres-notes.pdf",
+      "seconds": 0.087,
+      "answer": "资料不足，无法根据所选文档回答。请上传相关资料或调整问题。",
+      "citations": [],
+      "refused": true,
+      "durationMs": 79,
+      "inputTokens": null,
+      "outputTokens": null
+    },
+    {
+      "query": "余弦距离如何用于搜索？",
+      "expectedFile": "postgres-notes.pdf",
+      "seconds": 1.136,
+      "answer": "资料不足。现有证据只说明 pgvector 扩展支持向量相似度搜索，没有说明余弦距离如何用于搜索 [S1]。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "d6201e93-78bf-462a-9cdd-6b000a5a821b",
+            "documentId": "557e6496-005e-4936-b3d3-5c69fb704298",
+            "filename": "postgres-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "The pgvector extension supports vector similarity search.\n",
+            "score": 0.5383292344190697
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1129,
+      "inputTokens": 103,
+      "outputTokens": 28
+    },
+    {
+      "query": "数据库怎样存储向量？",
+      "expectedFile": "postgres-notes.pdf",
+      "seconds": 1.191,
+      "answer": "资料不足。现有资料只说明 PostgreSQL 存储关系型数据 [S1]，未说明数据库如何存储向量。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "258f336a-b961-4672-8350-f81073febfae",
+            "documentId": "557e6496-005e-4936-b3d3-5c69fb704298",
+            "filename": "postgres-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "PostgreSQL stores relational data.\n",
+            "score": 0.6100181543762175
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1183,
+      "inputTokens": 99,
+      "outputTokens": 24
+    },
+    {
+      "query": "月球绕哪颗行星运行？",
+      "expectedFile": "astronomy-notes.pdf",
+      "seconds": 1.27,
+      "answer": "月球绕地球运行 [S1]。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "a0655fc7-1dbc-4a5d-b052-9aa960bc3cae",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "The Moon orbits Earth.\n",
+            "score": 0.6707944462789425
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "3ecd5eb3-e403-4f41-97bf-a81ce2cc1d48",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Mars is a planet in the solar system.\n",
+            "score": 0.5682866938277693
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1262,
+      "inputTokens": 130,
+      "outputTokens": 8
+    },
+    {
+      "query": "太阳系中的地球是什么？",
+      "expectedFile": "astronomy-notes.pdf",
+      "seconds": 1.122,
+      "answer": "资料不足：提供的证据中没有关于地球的说明。[S1][S2]",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "3ecd5eb3-e403-4f41-97bf-a81ce2cc1d48",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Mars is a planet in the solar system.\n",
+            "score": 0.6026127085976992
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "a0655fc7-1dbc-4a5d-b052-9aa960bc3cae",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "The Moon orbits Earth.\n",
+            "score": 0.48711329698564
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1114,
+      "inputTokens": 129,
+      "outputTokens": 17
+    },
+    {
+      "query": "月球和地球有什么关系？",
+      "expectedFile": "astronomy-notes.pdf",
+      "seconds": 1.011,
+      "answer": "月球绕地球运行 [S1]。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "a0655fc7-1dbc-4a5d-b052-9aa960bc3cae",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "The Moon orbits Earth.\n",
+            "score": 0.6617435032893719
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "3ecd5eb3-e403-4f41-97bf-a81ce2cc1d48",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Mars is a planet in the solar system.\n",
+            "score": 0.5935470873321241
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1003,
+      "inputTokens": 128,
+      "outputTokens": 8
+    },
+    {
+      "query": "Earth 和 Moon 的轨道关系是什么？",
+      "expectedFile": "astronomy-notes.pdf",
+      "seconds": 1.161,
+      "answer": "月亮绕地球运行。 [S1]",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "a0655fc7-1dbc-4a5d-b052-9aa960bc3cae",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 1,
+            "chunkIndex": 0,
+            "content": "The Moon orbits Earth.\n",
+            "score": 0.7415572137032036
+          }
+        },
+        {
+          "id": "S2",
+          "source": {
+            "chunkId": "3ecd5eb3-e403-4f41-97bf-a81ce2cc1d48",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Mars is a planet in the solar system.\n",
+            "score": 0.57702918914336
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1153,
+      "inputTokens": 133,
+      "outputTokens": 9
+    },
+    {
+      "query": "太阳在太阳系里是什么？",
+      "expectedFile": "astronomy-notes.pdf",
+      "seconds": 1.494,
+      "answer": "资料不足，无法据现有证据说明太阳在太阳系里是什么。[S1] 仅提到“Mars is a planet in the solar system”。",
+      "citations": [
+        {
+          "id": "S1",
+          "source": {
+            "chunkId": "3ecd5eb3-e403-4f41-97bf-a81ce2cc1d48",
+            "documentId": "715068a5-0631-4ac8-a874-74a28499c141",
+            "filename": "astronomy-notes.pdf",
+            "pageNumber": 3,
+            "chunkIndex": 1,
+            "content": "Mars is a planet in the solar system.\n",
+            "score": 0.6235137070030851
+          }
+        }
+      ],
+      "refused": false,
+      "durationMs": 1485,
+      "inputTokens": 103,
+      "outputTokens": 31
+    }
+  ],
+  "agents": [
+    {
+      "case": 1,
+      "expectedTool": "searchDocuments",
+      "passed": true,
+      "seconds": 4.152,
+      "answer": "我根据资料检索得到的原文回答（资料内容有限，只作如实转述）：\n\n**资料中找到的内容**\n\n- 《java-notes.pdf》第 1 页提到：“Dependency injection supplies dependencies through constructors.”（依赖注入通过构造函数提供依赖。）[S1]\n- 《java-notes.pdf》第 3 页提到：“Spring manages components as beans.”（Spring 将组件作为 bean 进行管理。）[S2]\n\n**据此可以说明**\n\n1. 依赖注入（Dependency Injection）的核心思路是：对象不自己去创建所依赖的对象，而是由外部把这个依赖“给”它。资料中明确指出，这种提供方式可以通过**构造函数**完成，也就是说，在构造对象时，把依赖作为构造参数传入。[S1]\n2. 在 Spring 框架的语境下，被管理的组件以 **bean** 的形式由容器统一管理；结合这个语境，依赖注入也通常由容器完成依赖的装配和提供。[S2]\n\n**需要说明的局限**\n\n现有资料只给出了这两句简短表述，没有涉及依赖注入的其它注入方式（例如 setter 注入、字段注入）、它与控制反转（IoC）的关系、优缺点对比或具体代码示例。因此，这些内容我无法依据资料回答；如果你需要，可以补充相关资料后我再检索讲解。\n\n另外，如果你希望巩固这个知识点，我也可以基于当前资料生成一组单选题。",
+      "executions": [
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.7227096277168005
+              }
+            },
+            {
+              "id": "S2",
+              "source": {
+                "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 3,
+                "chunkIndex": 1,
+                "content": "Spring manages components as beans.\n",
+                "score": 0.4867315695896035
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "expectedTool": "generateQuiz",
+      "passed": true,
+      "seconds": 5.687,
+      "answer": "以下是基于资料生成的依赖注入练习题：\n\n## 练习题\n\n**1. 根据资料，依赖注入通过什么方式提供依赖？**\n- A. 构造函数 ✅\n- B. 静态常量池\n- C. 单例注册表\n- D. 属性文件\n\n> 解析：资料指出依赖注入通过构造函数提供依赖。[S1]\n\n**2. 根据资料，Spring 如何管理组件？**\n- A. 通过构造函数提供依赖\n- B. 作为 bean 管理 ✅\n- C. 只作为属性文件管理\n- D. 只作为线程管理\n\n> 解析：资料说明 Spring 将组件作为 bean 管理。[S2]\n\n**3. 依据资料，下列哪项是关于依赖注入的正确描述？**\n- A. 由属性文件提供\n- B. 由单例注册表提供\n- C. 由构造函数提供 ✅\n- D. 由静态方法提供\n\n> 解析：资料明确指出依赖由构造函数提供。[S1]\n\n## 资料来源\n- **[S1]** `java-notes.pdf` 第 1 页：“Dependency injection supplies dependencies through constructors.”\n- **[S2]** `java-notes.pdf` 第 3 页：“Spring manages components as beans.”\n\n需要我针对某个具体考点（例如构造器注入 vs. 字段注入的对比）再补充出题吗？",
+      "executions": [
+        {
+          "tool": "generateQuiz",
+          "result": {
+            "quiz": {
+              "questions": [
+                {
+                  "question": "根据资料，依赖注入通过什么方式提供依赖？",
+                  "options": [
+                    "构造函数",
+                    "静态常量池",
+                    "单例注册表",
+                    "属性文件"
+                  ],
+                  "answerIndex": 0,
+                  "explanation": "证据指出依赖注入通过构造函数提供依赖。[S1]",
+                  "citationId": "S1"
+                },
+                {
+                  "question": "根据资料，Spring 如何管理组件？",
+                  "options": [
+                    "通过构造函数提供依赖",
+                    "作为 bean 管理",
+                    "只作为属性文件管理",
+                    "只作为线程管理"
+                  ],
+                  "answerIndex": 1,
+                  "explanation": "证据说明 Spring 将组件作为 bean 管理。[S2]",
+                  "citationId": "S2"
+                },
+                {
+                  "question": "依据资料，下列哪项是关于依赖注入的正确描述？",
+                  "options": [
+                    "由属性文件提供",
+                    "由单例注册表提供",
+                    "由构造函数提供",
+                    "由静态方法提供"
+                  ],
+                  "answerIndex": 2,
+                  "explanation": "资料明确指出依赖由构造函数提供。[S1]",
+                  "citationId": "S1"
+                }
+              ]
+            },
+            "citations": [
+              {
+                "id": "S1",
+                "source": {
+                  "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 1,
+                  "chunkIndex": 0,
+                  "content": "Dependency injection supplies dependencies through constructors.\n",
+                  "score": 0.7227096277168005
+                }
+              },
+              {
+                "id": "S2",
+                "source": {
+                  "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 3,
+                  "chunkIndex": 1,
+                  "content": "Spring manages components as beans.\n",
+                  "score": 0.4867315695896035
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "expectedTool": "searchDocuments",
+      "passed": true,
+      "seconds": 4.229,
+      "answer": "## 检索结果与解释\n\n**检索到的唯一资料原文（S1）**：\n> \"Dependency injection supplies dependencies through constructors.\"\n> （依赖注入通过构造函数提供依赖。）\n> —— `java-notes.pdf`，第 1 页\n\n**基于该资料可以确认的内容：**\n- 依赖注入（Dependency Injection, DI）的基本做法是：一个类不自建它所需的依赖对象，而是由外部把这些依赖“注入”进来。\n- 资料明确指出了**构造器注入**这一种方式——依赖通过构造函数参数传入。\n\n**资料不足以回答的部分：**\n你这次要问的是“解释依赖注入”，但你提供的资料只有一个极简定义句。以下内容在我检索到的资料里**没有出现**，因此我不能凭臆测替你补充成“资料依据”：\n- 控制反转（IoC）与 DI 的关系\n- setter 注入、字段/注解注入、接口注入等其他方式\n- DI 带来的好处（解耦、可测试性、生命周期管理）\n- 容器/框架层面的实现机制\n\n**建议：** 如果你想要上述内容的完整讲解，请把相关章节（例如讲义中 DI 类型对比、Spring 容器部分）纳入学习资料，我可以再检索并给出带页码引用的解释。另外，需要我基于当前这一页内容出一份单选练习题吗？",
+      "executions": [
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.6855460371590798
+              }
+            }
+          ]
+        },
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.6641502175689687
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "expectedTool": "generateQuiz",
+      "passed": true,
+      "seconds": 6.339,
+      "answer": "已为您根据资料生成依赖注入练习题，共 3 道单选题：\n\n---\n\n**第 1 题：依赖注入通过什么方式提供依赖？**\n- A. 通过全局变量\n- B. 通过构造函数 ✅\n- C. 通过配置文件注释\n- D. 通过数据库连接\n> 解析：资料指出依赖注入通过构造函数提供依赖。\n> 来源：java-notes.pdf 第 1 页 [S1]\n\n---\n\n**第 2 题：Spring 如何管理组件？**\n- A. 作为线程\n- B. 作为文件\n- C. 作为 bean ✅\n- D. 作为 SQL 语句\n> 解析：资料指出 Spring 将组件作为 bean 管理。\n> 来源：java-notes.pdf 第 3 页 [S2]\n\n---\n\n**第 3 题：仅依据给定资料，依赖注入提供依赖的方式是哪一项？**\n- A. 无法依据该资料判断 ✅部分提示：见下方说明\n- B. 总由字段赋值提供\n- C. 总由静态方法提供\n- D. 总由继承提供\n> 解析：资料只说明依赖由构造函数提供，未提及字段赋值、静态方法或继承等替代方式，因此其他说法均无依据。\n> 来源：java-notes.pdf 第 1 页 [S1]\n\n---\n\n⚠️ 说明：第 3 题的官方答案为 A（“无法依据该资料判断”），但题意本身有歧义——资料中其实还有“通过构造函数”这一选项外的事实依据。如果您希望我把它改成更严谨的表述（例如“资料中明确指出的提供方式是”——答案设为构造函数），或补充关于依赖注入的其他类型题目（如 setter 注入、注解注入），请告诉我，我可以重新检索资料后再出题。\n\n另外提示：目前检索到的资料非常简短（仅两条短句），题目覆盖面有限。如需更丰富的练习，建议确认一下所选资料范围。",
+      "executions": [
+        {
+          "tool": "generateQuiz",
+          "result": {
+            "quiz": {
+              "questions": [
+                {
+                  "question": "根据证据，依赖注入通过什么方式提供依赖？",
+                  "options": [
+                    "通过全局变量",
+                    "通过构造函数",
+                    "通过配置文件注释",
+                    "通过数据库连接"
+                  ],
+                  "answerIndex": 1,
+                  "explanation": "证据指出依赖注入通过构造函数提供依赖。[S1]",
+                  "citationId": "S1"
+                },
+                {
+                  "question": "根据证据，Spring 如何管理组件？",
+                  "options": [
+                    "作为线程",
+                    "作为文件",
+                    "作为 bean",
+                    "作为 SQL 语句"
+                  ],
+                  "answerIndex": 2,
+                  "explanation": "证据指出 Spring 将组件作为 bean 管理。[S2]",
+                  "citationId": "S2"
+                },
+                {
+                  "question": "仅依据给定证据，依赖注入提供依赖的方式是哪一项？",
+                  "options": [
+                    "无法依据该证据判断",
+                    "总由字段赋值提供",
+                    "总由静态方法提供",
+                    "总由继承提供"
+                  ],
+                  "answerIndex": 0,
+                  "explanation": "证据只说明依赖由构造函数提供，未说明可替代内部依赖注入的选择，因此无法支持其他说法。[S1]",
+                  "citationId": "S1"
+                }
+              ]
+            },
+            "citations": [
+              {
+                "id": "S1",
+                "source": {
+                  "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 1,
+                  "chunkIndex": 0,
+                  "content": "Dependency injection supplies dependencies through constructors.\n",
+                  "score": 0.7227096277168005
+                }
+              },
+              {
+                "id": "S2",
+                "source": {
+                  "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 3,
+                  "chunkIndex": 1,
+                  "content": "Spring manages components as beans.\n",
+                  "score": 0.4867315695896035
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "expectedTool": "searchDocuments",
+      "passed": true,
+      "seconds": 4.509,
+      "answer": "检索到的资料非常有限，只能提供很简要的信息：\n\n**依据资料：**\n\n- **S1（java-notes.pdf，第1页）**：原文为 “Dependency injection supplies dependencies through constructors.” （依赖注入通过构造函数提供依赖。）\n- **S2（java-notes.pdf，第3页）**：原文为 “Spring manages components as beans.” （Spring 将组件作为 bean 管理。）\n\n**基于这两条资料的归纳：**\n\n1. 依赖注入的核心机制是：对象**不自己创建依赖**；依赖由外部**通过构造函数传入**（即构造器注入）。因此，对象与具体依赖之间的耦合被削弱，对象的创建与使用得以分离。\n\n2. 在与 Spring 框架的关系上，资料只说明 Spring 把组件当作 bean 来管理。这些被管理的 bean 正好可以作为前面的依赖，注入到需要它们的对象中（这一层因果联系是根据常识作出的推论，资料本身未明确展开）。\n\n**需要说明的不足：**\n\n资料对这一主题只在概念层面各给出一句话，没有涉及：\n- 依赖注入的其他方式（setter 注入、字段/注解注入）以及它们的取舍；\n- 为什么要使用依赖注入（可测试性、可替换实现、降低耦合）的具体论述；\n- 注入容器（IoC 容器）的工作机制、bean 生命周期与作用域；\n- 相关面试考点或代码示例。\n\n因此，如果你想深入研究“使用注入的好处与可能缺点”“IoC 与 DI 的概念区分”，或需要根据资料出练习题，当前资料不足以给出有依据的完整答案。建议提供更完整的教材或笔记章节；补充后，我可以基于更多原文再作解释，也可以生成练习题。",
+      "executions": [
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.8086907863617001
+              }
+            },
+            {
+              "id": "S2",
+              "source": {
+                "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 3,
+                "chunkIndex": 1,
+                "content": "Spring manages components as beans.\n",
+                "score": 0.4587904761779875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "expectedTool": "generateQuiz",
+      "passed": true,
+      "seconds": 6.657,
+      "answer": "我已经调用工具出题了，但练习题不能全部采用，需要做筛选。\n\n**资料实际情况（比较有限）**\n\n我在资料中只检出了两条相关原文，而且内容非常简短：\n\n- **[S1]**（java-notes.pdf，第1页）：\"Dependency injection supplies dependencies through constructors.\"（依赖注入通过构造函数提供依赖）\n- **[S2]**（java-notes.pdf，第3页）：\"Spring manages components as beans.\"（Spring 将组件作为 Bean 管理）\n\n**回到题目来看**\n\n- **第1题**（依赖注入通过什么方式提供依赖？答案：通过构造函数）——有 [S1] 支撑，可以保留。\n- **第3题**（同样的知识点，答案也是“构造函数”）——和第1题重复，属于同一句原文的两个问法，建议删掉。\n- **第2题**（Spring 将组件管理为什么？答案：Bean）——虽引了 [S2]，但本只是要按“依赖注入”出题；这道题考的是 Spring 的 Bean 管理，略偏离主题。想留就留，但需标明它考的是 Spring 容器。\n\n另外，**这些选项只是根据那一句原文编出来的**，不是资料中写明的对比内容。资料没有讲“构造注入、字段注入、Setter 注入”的类型划分，也没有讲注解（如 `@Autowired`）、作用域、循环依赖等内容。因此按你的要求，这些方面我**不能出题，只能明确告诉你：现有资料不足**。\n\n**建议**\n\n目前可用来命题的有效知识点其实只有一条很概括的结论。如果要成体系地出题（例如区分三种注入方式、了解 `@Autowired` 的用法和 Bean 生命周期），还需要补充更完整的依赖注入章节资料；补充后请再让我检索并复核。现在我能提供的是第1题，而第3题是重复内容，不建议保留。",
+      "executions": [
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.6917755101664033
+              }
+            }
+          ]
+        },
+        {
+          "tool": "generateQuiz",
+          "result": {
+            "quiz": {
+              "questions": [
+                {
+                  "question": "依赖注入通过什么方式提供依赖？",
+                  "options": [
+                    "通过构造函数",
+                    "通过静态字段",
+                    "通过全局变量",
+                    "通过配置文件"
+                  ],
+                  "answerIndex": 0,
+                  "explanation": "资料指出依赖注入通过构造函数提供依赖。[S1]",
+                  "citationId": "S1"
+                },
+                {
+                  "question": "Spring 将组件管理为什么？",
+                  "options": [
+                    "线程",
+                    "模块",
+                    "Bean",
+                    "数据库"
+                  ],
+                  "answerIndex": 2,
+                  "explanation": "资料指出 Spring 将组件作为 Bean 管理。[S2]",
+                  "citationId": "S2"
+                },
+                {
+                  "question": "根据资料，依赖注入提供依赖的途径是？",
+                  "options": [
+                    "事件总线",
+                    "构造函数",
+                    "注解处理器",
+                    "反射缓存"
+                  ],
+                  "answerIndex": 1,
+                  "explanation": "资料明确指出依赖注入通过构造函数提供依赖。[S1]",
+                  "citationId": "S1"
+                }
+              ]
+            },
+            "citations": [
+              {
+                "id": "S1",
+                "source": {
+                  "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 1,
+                  "chunkIndex": 0,
+                  "content": "Dependency injection supplies dependencies through constructors.\n",
+                  "score": 0.7227096277168005
+                }
+              },
+              {
+                "id": "S2",
+                "source": {
+                  "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 3,
+                  "chunkIndex": 1,
+                  "content": "Spring manages components as beans.\n",
+                  "score": 0.4867315695896035
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "expectedTool": "searchDocuments",
+      "passed": true,
+      "seconds": 4.024,
+      "answer": "根据搜索结果，资料中对“依赖注入”的说明比较有限，以下是符合资料原文的内容：\n\n**依赖注入（Dependency Injection）**\n\n- 资料 `java-notes.pdf`（第 1 页）指出：**依赖注入通过构造函数提供依赖**（原文：“Dependency injection supplies dependencies through constructors.”）据【S1】。\n- 相关背景：在 Spring 中，组件以 bean（Bean，由 Spring 容器创建并管理的对象）的方式进行管理【S2】（`java-notes.pdf` 第 3 页）。\n\n**说明与限制**\n\n资料中仅体现了“构造器注入”“由容器/框架管理组件（bean）”这样的要点，并未展开的内容包括：\n\n- 依赖注入的完整定义以及与“控制反转”（IoC）的关系；\n- setter 注入、字段注入、方法注入等其他注入方式；\n- 依赖注入的优点（如解耦、便于测试、便于替换实现）等。\n\n因此，我不会根据这些资料之外的内容继续扩展或编造这些细节。如果你需要，我可以：①使用现有资料给你出一道关于依赖注入的单选练习题；或者②如果你有更完整的资料（如讲解 IoC/依赖注入的章节），可以重新搜索后再做系统解释。\n\n需要我基于当前资料出一份练习题吗？",
+      "executions": [
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.8122254125937588
+              }
+            },
+            {
+              "id": "S2",
+              "source": {
+                "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 3,
+                "chunkIndex": 1,
+                "content": "Spring manages components as beans.\n",
+                "score": 0.4790295946019655
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "expectedTool": "generateQuiz",
+      "passed": true,
+      "seconds": 5.486,
+      "answer": "已按“依赖注入”资料生成练习题，共 3 题（单选）：\n\n**1. 根据资料，依赖注入通过什么方式提供依赖？**\n- A. 通过字段赋值提供依赖\n- B. 通过方法返回值提供依赖\n- C. 通过构造器提供依赖\n- D. 通过配置文件提供依赖\n- **答案：C** — 资料指出依赖注入通过构造器提供依赖。［S1］\n\n**2. 关于依赖注入，哪项说法有证据支持？**\n- A. 依赖注入只能用于测试\n- B. 依赖注入通过构造器提供依赖\n- C. 依赖注入由 Spring 以 bean 形式管理\n- D. 依赖注入不需要任何依赖\n- **答案：B** — 资料说明依赖注入是通过构造器提供依赖。［S1］\n\n**3. 根据资料，Spring 如何管理组件？**\n- A. 作为数据库表管理\n- B. 作为线程管理\n- C. 作为文件管理\n- D. 作为 bean 管理\n- **答案：D** — 资料说明 Spring 将组件作为 bean 管理。［S2］\n\n**来源引用**\n- ［S1］《java-notes.pdf》第 1 页 — “Dependency injection supplies dependencies through constructors.”\n- ［S2］《java-notes.pdf》第 3 页 — “Spring manages components as beans.”\n\n提示：现有资料对依赖注入的说明较简短（仅覆盖“通过构造器提供依赖”和 Spring 以 bean 管理组件两点），因此题目主要围绕这两句原文；若需要更多角度（如注入类型对比、适用场景、优缺点），建议补充更完整的资料后再出题。",
+      "executions": [
+        {
+          "tool": "generateQuiz",
+          "result": {
+            "quiz": {
+              "questions": [
+                {
+                  "question": "根据资料，依赖注入通过什么方式提供依赖？",
+                  "options": [
+                    "通过字段赋值提供依赖",
+                    "通过方法返回值提供依赖",
+                    "通过构造器提供依赖",
+                    "通过配置文件提供依赖"
+                  ],
+                  "answerIndex": 2,
+                  "explanation": "资料指出依赖注入通过构造器提供依赖。[S1]",
+                  "citationId": "S1"
+                },
+                {
+                  "question": "关于依赖注入，哪项说法有证据支持？",
+                  "options": [
+                    "依赖注入只能用于测试",
+                    "依赖注入通过构造器提供依赖",
+                    "依赖注入由Spring以bean形式管理",
+                    "依赖注入不需要任何依赖"
+                  ],
+                  "answerIndex": 1,
+                  "explanation": "资料说明依赖注入是通过构造器提供依赖，因此该描述正确。[S1]",
+                  "citationId": "S1"
+                },
+                {
+                  "question": "根据资料，Spring如何管理组件？",
+                  "options": [
+                    "Spring将组件作为数据库表管理",
+                    "Spring将组件作为线程管理",
+                    "Spring将组件作为文件管理",
+                    "Spring将组件作为bean管理"
+                  ],
+                  "answerIndex": 3,
+                  "explanation": "资料说明Spring将组件作为bean管理。[S2]",
+                  "citationId": "S2"
+                }
+              ]
+            },
+            "citations": [
+              {
+                "id": "S1",
+                "source": {
+                  "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 1,
+                  "chunkIndex": 0,
+                  "content": "Dependency injection supplies dependencies through constructors.\n",
+                  "score": 0.7227096277168005
+                }
+              },
+              {
+                "id": "S2",
+                "source": {
+                  "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 3,
+                  "chunkIndex": 1,
+                  "content": "Spring manages components as beans.\n",
+                  "score": 0.4867315695896035
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "expectedTool": "searchDocuments",
+      "passed": true,
+      "seconds": 3.059,
+      "answer": "根据检索结果，只有一条相关资料：\n\n**资料中的解释**（来源 S1 · `java-notes.pdf` 第 1 页）：\n\n> \"Dependency injection supplies dependencies through constructors.\"\n> （依赖注入通过构造函数来提供依赖。）\n\n**引用：** [S1] java-notes.pdf, p.1\n\n**说明：** 目前检索到的资料只覆盖了一点：依赖注入是通过构造函数把依赖传入对象，而不会由对象自己创建依赖。不过关于依赖注入的完整解释，例如它要解决什么问题、有哪些其他注入方式（setter 注入、接口注入）、容器和配置如何参与、与「控制反转（IoC）」的关系、优缺点等，现有资料都没有提及。\n\n如果你需要更完整的解释，建议补充相关章节或文档；在你提供更多资料之后，我可以再做检索，也可以基于这些资料为你出练习题。",
+      "executions": [
+        {
+          "tool": "searchDocuments",
+          "result": [
+            {
+              "id": "S1",
+              "source": {
+                "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                "filename": "java-notes.pdf",
+                "pageNumber": 1,
+                "chunkIndex": 0,
+                "content": "Dependency injection supplies dependencies through constructors.\n",
+                "score": 0.7691716001902057
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "expectedTool": "generateQuiz",
+      "passed": true,
+      "seconds": 5.796,
+      "answer": "已根据资料生成题目，来源为 `java-notes.pdf`。以下是 3 道单选题：\n\n**第 1 题** 依赖注入通过什么方式提供依赖？\nA. 构造函数　B. 配置文件　C. 环境变量　D. 命令行参数\n✅ 答案：**A**\n📖 说明：资料指出依赖注入（Dependency Injection）是通过构造函数来传入依赖的。来源：java-notes.pdf 第1页（S1）\n\n**第 2 题** Spring 将组件视为什么？\nA. 模块　B. 插件　C. Bean　D. 服务\n✅ 答案：**C**\n📖 说明：资料指出 Spring 将组件的管理单位称为 Bean。来源：java-notes.pdf 第3页（S2）\n\n**第 3 题** 关于依赖注入，以下哪项与资料一致？\nA. 依赖由外部通过构造函数传递给对象\nB. 依赖由对象自行创建\nC. 依赖通过全局变量访问\nD. 依赖在运行时动态删除\n✅ 答案：**A**\n📖 说明：这与 S1 的表述一致：依赖注入的本质是只提供依赖、不自行创建。来源：java-notes.pdf 第1页（S1）\n\n⚠️ 备考提示：现有可用资料仅为两段简短的英文笔记，内容比较有限，所以题目仅覆盖“通过构造函数注入”和“Spring Bean”两个知识点。如果想获得更深入的题目（例如接口注入、setter 注入，以及控制反转与依赖注入的关系），需要再提供相关章节的资料，我再为你出题。\n\n需要我把这些题换成中文表述、补充顺口好记的记忆口诀，或者做错题讲解吗？",
+      "executions": [
+        {
+          "tool": "generateQuiz",
+          "result": {
+            "quiz": {
+              "questions": [
+                {
+                  "question": "依赖注入通过什么方式提供依赖？",
+                  "options": [
+                    "构造函数",
+                    "配置文件",
+                    "环境变量",
+                    "命令行参数"
+                  ],
+                  "answerIndex": 0,
+                  "explanation": "证据指出依赖注入通过构造函数提供依赖。",
+                  "citationId": "S1"
+                },
+                {
+                  "question": "Spring将组件视为什么？",
+                  "options": [
+                    "模块",
+                    "插件",
+                    "Bean",
+                    "服务"
+                  ],
+                  "answerIndex": 2,
+                  "explanation": "证据指出Spring将组件作为Bean管理。",
+                  "citationId": "S2"
+                },
+                {
+                  "question": "关于依赖注入，以下哪项与证据一致？",
+                  "options": [
+                    "依赖通过构造函数传递给对象",
+                    "依赖由对象自行创建",
+                    "依赖通过全局变量访问",
+                    "依赖在运行时动态删除"
+                  ],
+                  "answerIndex": 0,
+                  "explanation": "证据指出依赖注入通过构造函数提供依赖。",
+                  "citationId": "S1"
+                }
+              ]
+            },
+            "citations": [
+              {
+                "id": "S1",
+                "source": {
+                  "chunkId": "30294194-c5a4-4f26-a1ac-63f406709a5e",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 1,
+                  "chunkIndex": 0,
+                  "content": "Dependency injection supplies dependencies through constructors.\n",
+                  "score": 0.7227096277168005
+                }
+              },
+              {
+                "id": "S2",
+                "source": {
+                  "chunkId": "3eb832a7-9e4c-4e99-87fa-80cf4c2bdce4",
+                  "documentId": "d603caa4-2c8f-4baf-885d-7f97afc06930",
+                  "filename": "java-notes.pdf",
+                  "pageNumber": 3,
+                  "chunkIndex": 1,
+                  "content": "Spring manages components as beans.\n",
+                  "score": 0.4867315695896035
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "emptyScopeRefuses": true,
+    "ragSSE": true,
+    "deletedTemporaryDocuments": true
+  },
+  "sse": {
+    "seconds": 0.958,
+    "body": "event:sources\ndata:[{\"id\":\"S1\",\"source\":{\"chunkId\":\"30294194-c5a4-4f26-a1ac-63f406709a5e\",\"documentId\":\"d603caa4-2c8f-4baf-885d-7f97afc06930\",\"filename\":\"java-notes.pdf\",\"pageNumber\":1,\"chunkIndex\":0,\"content\":\"Dependency injection supplies dependencies through constructors.\\n\",\"score\":0.6470882541922963}}]\n\nevent:token\ndata:资料\n\nevent:token\ndata:对\n\nevent:token\ndata:依赖\n\nevent:token\ndata:注入\n\nevent:token\ndata:的\n\nevent:token\ndata:说明\n\nevent:token\ndata:有限\n\nevent:token\ndata:：\n\nevent:token\ndata:依赖\n\nevent:token\ndata:注入\n\nevent:token\ndata:通过\n\nevent:token\ndata:构造函数\n\nevent:token\ndata:提供\n\nevent:token\ndata:依赖\n\nevent:token\ndata: [\n\nevent:token\ndata:S\n\nevent:token\ndata:1\n\nevent:token\ndata:]。\n\nevent:token\ndata:资料\n\nevent:token\ndata:未\n\nevent:token\ndata:进一步\n\nevent:token\ndata:解释\n\nevent:token\ndata:其\n\nevent:token\ndata:定义\n\nevent:token\ndata:、\n\nevent:token\ndata:类型\n\nevent:token\ndata:或\n\nevent:token\ndata:优缺点\n\nevent:token\ndata:，\n\nevent:token\ndata:无法\n\nevent:token\ndata:补充\n\nevent:token\ndata:更多\n\nevent:token\ndata:内容\n\nevent:token\ndata:。\n\nevent:done\ndata:{\"refused\":false,\"answer\":\"资料对依赖注入的说明有限：依赖注入通过构造函数提供依赖 [S1]。资料未进一步解释其定义、类型或优缺点，无法补充更多内容。\"}\n\n"
+  }
+}

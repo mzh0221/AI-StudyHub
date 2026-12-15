@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "kind": "synthetic bilingual six-fact dataset; 24 answerable and 6 unanswerable",
+  "questions": [
+    {
+      "id": "q01",
+      "query": "依赖注入如何提供依赖？",
+      "answer": "依赖通过构造方法提供。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "Dependency injection supplies dependencies through constructors."
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "query": "构造方法在依赖注入中起什么作用？",
+      "answer": "依赖通过构造方法提供。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "Dependency injection supplies dependencies through constructors."
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "query": "DI 通过什么方式交付依赖？",
+      "answer": "依赖通过构造方法提供。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "Dependency injection supplies dependencies through constructors."
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "query": "How are dependencies supplied?",
+      "answer": "依赖通过构造方法提供。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "Dependency injection supplies dependencies through constructors."
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "query": "Spring 将组件作为何种对象管理？",
+      "answer": "Spring 以 Bean 的形式管理组件。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Spring manages components as beans."
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "query": "组件由谁管理？",
+      "answer": "Spring 以 Bean 的形式管理组件。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Spring manages components as beans."
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "query": "Spring 管理的组件叫什么？",
+      "answer": "Spring 以 Bean 的形式管理组件。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Spring manages components as beans."
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "query": "What does Spring manage as beans?",
+      "answer": "Spring 以 Bean 的形式管理组件。",
+      "relevant": [
+        {
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Spring manages components as beans."
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "query": "PostgreSQL 存储哪类数据？",
+      "answer": "PostgreSQL 存储关系型数据。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "PostgreSQL stores relational data."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "哪个数据库存储关系数据？",
+      "answer": "PostgreSQL 存储关系型数据。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "PostgreSQL stores relational data."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "资料如何描述 PostgreSQL 的用途？",
+      "answer": "PostgreSQL 存储关系型数据。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "PostgreSQL stores relational data."
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "What data does PostgreSQL store?",
+      "answer": "PostgreSQL 存储关系型数据。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "PostgreSQL stores relational data."
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "哪个扩展支持向量相似度搜索？",
+      "answer": "pgvector 扩展支持向量相似度检索。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "The pgvector extension supports vector similarity search."
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "query": "pgvector 的作用是什么？",
+      "answer": "pgvector 扩展支持向量相似度检索。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "The pgvector extension supports vector similarity search."
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "query": "如何给 PostgreSQL 增加向量检索？",
+      "answer": "pgvector 扩展支持向量相似度检索。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "The pgvector extension supports vector similarity search."
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "query": "Which extension supports similarity search?",
+      "answer": "pgvector 扩展支持向量相似度检索。",
+      "relevant": [
+        {
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "The pgvector extension supports vector similarity search."
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "query": "月球绕什么天体运行？",
+      "answer": "月球绕地球运行。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "The Moon orbits Earth."
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "query": "地球与月球的轨道关系是什么？",
+      "answer": "月球绕地球运行。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "The Moon orbits Earth."
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "query": "哪个天体绕地球转？",
+      "answer": "月球绕地球运行。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "The Moon orbits Earth."
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "query": "What does the Moon orbit?",
+      "answer": "月球绕地球运行。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "evidence": "The Moon orbits Earth."
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "query": "火星属于哪个系统？",
+      "answer": "火星是太阳系的一颗行星。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Mars is a planet in the solar system."
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "query": "Mars 是什么类型的天体？",
+      "answer": "火星是太阳系的一颗行星。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Mars is a planet in the solar system."
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "query": "资料提及太阳系中的哪颗行星？",
+      "answer": "火星是太阳系的一颗行星。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Mars is a planet in the solar system."
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "query": "Is Mars a planet in the solar system?",
+      "answer": "火星是太阳系的一颗行星。",
+      "relevant": [
+        {
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "evidence": "Mars is a planet in the solar system."
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "query": "今天苹果股票价格是多少？",
+      "answer": "资料不足",
+      "relevant": []
+    },
+    {
+      "id": "q26",
+      "query": "资料里的余弦距离计算公式是什么？",
+      "answer": "资料不足",
+      "relevant": []
+    },
+    {
+      "id": "q27",
+      "query": "Spring Bean 的五种作用域是什么？",
+      "answer": "资料不足",
+      "relevant": []
+    },
+    {
+      "id": "q28",
+      "query": "太阳的质量是多少？",
+      "answer": "资料不足",
+      "relevant": []
+    },
+    {
+      "id": "q29",
+      "query": "PostgreSQL 的备份恢复命令是什么？",
+      "answer": "资料不足",
+      "relevant": []
+    },
+    {
+      "id": "q30",
+      "query": "月球的精确半径是多少？",
+      "answer": "资料不足",
+      "relevant": []
+    }
+  ]
+}

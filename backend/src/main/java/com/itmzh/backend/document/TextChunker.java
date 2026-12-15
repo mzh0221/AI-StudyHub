@@ -26,7 +26,7 @@ public class TextChunker {
                 if (!content.isBlank()) {
                     chunks.add(new ChunkDraft(chunks.size(), page.pageNumber(), start, end, content));
                     if (chunks.size() > settings.getMaxChunks()) {
-                        throw new DocumentError(HttpStatus.UNPROCESSABLE_CONTENT, "TOO_MANY_CHUNKS", "PDF 文本片段数量超过上限");
+                        throw new DocumentError(HttpStatus.UNPROCESSABLE_CONTENT, "TOO_MANY_CHUNKS", "文档文本片段数量超过上限");
                     }
                 }
                 if (end == points.length) break;

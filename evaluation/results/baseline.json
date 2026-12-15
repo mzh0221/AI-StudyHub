@@ -1,0 +1,1637 @@
+{
+  "datasetVersion": 1,
+  "kind": "synthetic six-fact retrieval benchmark; unanswerable excluded from recall and MRR",
+  "method": "pgvector exact cosine top5",
+  "nAnswerable": 24,
+  "nUnanswerable": 6,
+  "Recall@5": 1.0,
+  "MRR": 0.9791666666666666,
+  "meanSeconds": 0.04332,
+  "documentIds": {
+    "java-notes.pdf": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+    "postgres-notes.pdf": "342ff73d-86d1-4f91-8c30-b2249215723f",
+    "astronomy-notes.pdf": "495bc03c-e4f2-4dca-a611-c4b2fe62db35"
+  },
+  "results": [
+    {
+      "id": "q01",
+      "query": "依赖注入如何提供依赖？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.17,
+      "hits": [
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.7417443836775174
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.48709043629594584
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.4714142680168285
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.4232898893835846
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3834799259115814
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "query": "构造方法在依赖注入中起什么作用？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.03,
+      "hits": [
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.6925006645916357
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.4343491572917636
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.3895768554279646
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.3537059022872071
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.34828362608134145
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "query": "DI 通过什么方式交付依赖？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0302,
+      "hits": [
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.6180465134465695
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.4409383359367727
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.4048381930397046
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.32307873047338775
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3156232411050456
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "query": "How are dependencies supplied?",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0348,
+      "hits": [
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.7029951019910042
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.49056986367774835
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.4238497472705234
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.3906842977546243
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3132709293277518
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "query": "Spring 将组件作为何种对象管理？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0293,
+      "hits": [
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.7572541815629057
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.47294915851092445
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.47185219340843343
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.38400673007325714
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.3749288357900702
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "query": "组件由谁管理？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.045,
+      "hits": [
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.5733109363027941
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.4964274785355426
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.43263654357186865
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.37139475775390207
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.3526534212120105
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "query": "Spring 管理的组件叫什么？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0452,
+      "hits": [
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.7285520272583991
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.42638544125730804
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.40430877183027514
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.36890717995299993
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.3415110620127748
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "query": "What does Spring manage as beans?",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.032,
+      "hits": [
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.8686138957090436
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.37483494723890076
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3638888922004666
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.3457528489092039
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3321110005776069
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "query": "PostgreSQL 存储哪类数据？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.1287,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.7988864896027733
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.4411852806851295
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.41125705115793143
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3792411027077476
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.35047821686338987
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "哪个数据库存储关系数据？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0307,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.7023540444238137
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.39924972014859805
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3858557693270783
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.38512818877517385
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3480893139628234
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "资料如何描述 PostgreSQL 的用途？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0332,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.7044622343042224
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.43029358531634565
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.4135054659227968
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.40977185135561434
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3483952537582107
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "What data does PostgreSQL store?",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.031,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.8080621452109352
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.4284515593840599
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.38454042949551326
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.34908320037031726
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.34373929166264094
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "哪个扩展支持向量相似度搜索？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0519,
+      "hits": [
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.7101750741087216
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.4490106045020634
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3722985456523844
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3711743268890222
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.3081154296535963
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "query": "pgvector 的作用是什么？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0256,
+      "hits": [
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.6235226129774242
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.40642920694177187
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.40211130355462077
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3640821793128366
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.28534280426682135
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "query": "如何给 PostgreSQL 增加向量检索？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 0.5,
+      "seconds": 0.0355,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.6207987296105287
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.5834770227771771
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.4062158465385466
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3889920579185555
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.30528229160180054
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "query": "Which extension supports similarity search?",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0497,
+      "hits": [
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.7355708979920973
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.42609102414953726
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.37328483899145426
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3440829608390956
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.3082194258905163
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "query": "月球绕什么天体运行？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0328,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.676730950073554
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.5652675835684889
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.36942760579915124
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.3258039161083801
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.2939339876174948
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "query": "地球与月球的轨道关系是什么？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.04,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.6713363924224406
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.58997520179977
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.3889484289601999
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.36827891592367246
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.2890594687777631
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "query": "哪个天体绕地球转？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0438,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.6039035072556717
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.47517939345056015
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.32270200117219006
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.2773152226650184
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.26702333292435565
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "query": "What does the Moon orbit?",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.033,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.8068641884650735
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.5426441994682978
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.4003353476324534
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.3318628473608858
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.2757962448961302
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "query": "火星属于哪个系统？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0253,
+      "hits": [
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.6363930268565394
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.506670713424697
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3907537264979596
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.37841951847077493
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3450431731369057
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "query": "Mars 是什么类型的天体？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0451,
+      "hits": [
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.7289738866768387
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.5235270317857936
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3986615413803509
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.35265048805490884
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.28336876135136013
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "query": "资料提及太阳系中的哪颗行星？",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0375,
+      "hits": [
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.5609339185078102
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.4594883000545884
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.38701667708259613
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.36580768008415476
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.301255414301442
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "query": "Is Mars a planet in the solar system?",
+      "recallAt5": 1.0,
+      "reciprocalRank": 1.0,
+      "seconds": 0.0391,
+      "hits": [
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.9025938321262138
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.561091370712718
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.41283303881676825
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.36536697928514184
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.2907204849816365
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "query": "今天苹果股票价格是多少？",
+      "recallAt5": null,
+      "reciprocalRank": null,
+      "seconds": 0.0292,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.41273635246266427
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.37681082582151193
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3526985980403603
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.32817479036155794
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.30173831278867214
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "query": "资料里的余弦距离计算公式是什么？",
+      "recallAt5": null,
+      "reciprocalRank": null,
+      "seconds": 0.0311,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.4017546176910515
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.3501991033554177
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.34374731965315153
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.33696666457354985
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.33248978898486936
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "query": "Spring Bean 的五种作用域是什么？",
+      "recallAt5": null,
+      "reciprocalRank": null,
+      "seconds": 0.0371,
+      "hits": [
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.630019338135566
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3558218903329342
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.3111077136461702
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.30981294536418924
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.30103953486917967
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "query": "太阳的质量是多少？",
+      "recallAt5": null,
+      "reciprocalRank": null,
+      "seconds": 0.0356,
+      "hits": [
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.4780924709651416
+        },
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.4031240824609159
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.38567703535469056
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.2777730557648188
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.25942609824357366
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "query": "PostgreSQL 的备份恢复命令是什么？",
+      "recallAt5": null,
+      "reciprocalRank": null,
+      "seconds": 0.0333,
+      "hits": [
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.5926829355518971
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.40605707186632045
+        },
+        {
+          "chunkId": "3b434c49-0f65-42d6-a6b4-910dc076bc26",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "Dependency injection supplies dependencies through constructors.\n",
+          "score": 0.3487843843488012
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.3299901288753724
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.3003486451785766
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "query": "月球的精确半径是多少？",
+      "recallAt5": null,
+      "reciprocalRank": null,
+      "seconds": 0.0339,
+      "hits": [
+        {
+          "chunkId": "bce195b4-bc4e-4f28-90a3-204e68353e4b",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "The Moon orbits Earth.\n",
+          "score": 0.5712947931007177
+        },
+        {
+          "chunkId": "3c8f2e68-1fe4-4184-bc1b-a2528422497d",
+          "documentId": "495bc03c-e4f2-4dca-a611-c4b2fe62db35",
+          "filename": "astronomy-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Mars is a planet in the solar system.\n",
+          "score": 0.5049651223712712
+        },
+        {
+          "chunkId": "72d0aed0-cbcf-4456-9955-b49babb32dfc",
+          "documentId": "0fe513bc-d8a8-4a95-9f98-a9efc98ad656",
+          "filename": "java-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "Spring manages components as beans.\n",
+          "score": 0.32964765076070157
+        },
+        {
+          "chunkId": "ff6e0c35-3749-4d1e-9d54-2aa1418c8b7c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 1,
+          "chunkIndex": 0,
+          "content": "PostgreSQL stores relational data.\n",
+          "score": 0.2798986196820086
+        },
+        {
+          "chunkId": "15f2e813-461d-49ed-8204-9ab0f10f200c",
+          "documentId": "342ff73d-86d1-4f91-8c30-b2249215723f",
+          "filename": "postgres-notes.pdf",
+          "pageNumber": 3,
+          "chunkIndex": 1,
+          "content": "The pgvector extension supports vector similarity search.\n",
+          "score": 0.2782966411621529
+        }
+      ]
+    }
+  ]
+}

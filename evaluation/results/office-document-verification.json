@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-11-08T05:01:55.078180+00:00",
+  "backend": {
+    "tests": 91,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "tests": 29,
+    "passed": 29,
+    "domComponentTests": 7,
+    "officeDomTests": 2,
+    "typescript": true,
+    "productionBuild": true
+  },
+  "python": {
+    "tests": 6,
+    "passed": 6
+  },
+  "office": {
+    "formats": [
+      "doc",
+      "docx",
+      "ppt",
+      "pptx"
+    ],
+    "parserTests": 8,
+    "integrationTests": 6,
+    "ragLocationTest": 1,
+    "database": "real local PostgreSQL + pgvector",
+    "embedding": "mock 3-dimensional vectors; no live embedding/model quality claim",
+    "chatModelRequested": false,
+    "coverage": [
+      "Chinese text",
+      "Word and slide tables",
+      "grouped slide text",
+      "preserved blank locations",
+      "UUID storage with original extension",
+      "full upload/process/embed/search/delete integration",
+      "original MIME and filename download",
+      "Unicode offsets and overlap reconstruction",
+      "fake/wrong container rejection and failed upload cleanup",
+      "text/location/archive entry budgets",
+      "Word preview and exact PowerPoint source location"
+    ]
+  },
+  "browserVisualQA": false,
+  "existingBackendProcess": "kept running; reload Maven and restart backend to enable the new parser"
+}

@@ -9,7 +9,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class PdfParserTests {
     @TempDir Path directory;
     private final DocumentSettings settings = new DocumentSettings();
-    private final PdfParser parser = new PdfParser(settings);
+    private final PdfParser parser = new PdfParser(settings,org.mockito.Mockito.mock(OcrService.class),new OcrSettings());
 
     @Test
     void threeTextPdfsKeepOriginalPageNumbersAndSkipBlankPages() throws Exception {

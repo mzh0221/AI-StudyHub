@@ -1,0 +1,39 @@
+{
+  "backend": {
+    "tests": 98,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "tests": 48,
+    "passed": 48,
+    "domComponentTests": 19,
+    "typescript": true,
+    "productionBuild": true
+  },
+  "runtime": "JDK 24.0.2; release 21; JDK21 runtime unverified",
+  "browserVisualQA": false,
+  "dockerBuild": "failed: Docker Hub TLS handshake timeout",
+  "httpChecks": {
+    "frontend": 200,
+    "apiThroughVite": 200,
+    "backendHealth": 200
+  },
+  "python": {
+    "tests": 6,
+    "passed": 6
+  },
+  "workspaceHttpSmoke": "evaluation/results/workspace-http-smoke.json",
+  "verifiedAt": "2026-11-09",
+  "officeFormats": [
+    "doc",
+    "docx",
+    "ppt",
+    "pptx"
+  ],
+  "officeEvidence": "evaluation/results/office-document-verification.json",
+  "experienceEvidence": "evaluation/results/experience-verification.json",
+  "runtimeNote": "Current 8080 service returned 404 for the excerpt endpoint. Frontend provides source quote/original-file fallback; restart latest backend for full preview.",
+  "markdownEvidence": "evaluation/results/markdown-verification.json"
+}

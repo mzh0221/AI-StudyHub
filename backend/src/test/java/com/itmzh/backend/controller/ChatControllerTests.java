@@ -31,6 +31,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @AutoConfigureMockMvc
 class ChatControllerTests {
     @MockitoBean
+    private com.itmzh.backend.folder.FolderRepository folderRepository;
+    @MockitoBean
     private DocumentRepository documentRepository;
     @MockitoBean
     private ChatService service;

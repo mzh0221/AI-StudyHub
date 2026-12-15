@@ -12,6 +12,8 @@ import com.itmzh.backend.document.DocumentRepository;
 })
 class BackendApplicationTests {
     @MockitoBean
+    private com.itmzh.backend.folder.FolderRepository folderRepository;
+    @MockitoBean
     private DocumentRepository documentRepository;
 
     @Test

@@ -1,0 +1,42 @@
+{
+  "verifiedAt": "2026-11-09T12:04:30.194238+00:00",
+  "backend": {
+    "tests": 98,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "tests": 48,
+    "passed": 48,
+    "domComponentTests": 19,
+    "typescript": true,
+    "productionBuild": true
+  },
+  "python": {
+    "tests": 6,
+    "passed": 6
+  },
+  "markdown": {
+    "parserTests": 5,
+    "integrationTests": 2,
+    "encoding": "strict UTF-8 with optional initial BOM",
+    "locations": "body blocks; fenced code retains blank lines",
+    "database": "real PostgreSQL + pgvector",
+    "embedding": "mock 3-dimensional vectors",
+    "coverage": [
+      "Chinese and emoji",
+      "BOM and CRLF",
+      "fenced code and unclosed fence",
+      "text/location/byte budgets",
+      "invalid encoding and binary rejection",
+      "browser MIME compatibility",
+      "upload parse embed search excerpt download delete",
+      "Unicode offsets and overlap reconstruction",
+      "MD file selection and exact citation block preview"
+    ]
+  },
+  "liveModelRequests": false,
+  "browserVisualQA": false,
+  "runtime": "Existing backend/frontend processes unchanged; restart latest backend in IDEA for MD support."
+}

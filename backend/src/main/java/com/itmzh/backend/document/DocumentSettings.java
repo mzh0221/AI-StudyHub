@@ -11,6 +11,7 @@ public class DocumentSettings {
     private Path storageDirectory = Path.of("data/uploads");
     private long maxBytes = 10 * 1024 * 1024;
     private int maxPages = 200;
+    private int maxWordBlocks = 5000;
     private int maxCharacters = 2_000_000;
     private int chunkSize = 600;
     private int overlap = 100;
@@ -20,6 +21,8 @@ public class DocumentSettings {
     public void setStorageDirectory(Path value) { storageDirectory = value; }
     public long getMaxBytes() { return maxBytes; }
     public void setMaxBytes(long value) { maxBytes = value; }
+    public int getMaxWordBlocks(){return maxWordBlocks;}
+    public void setMaxWordBlocks(int value){maxWordBlocks=value;}
     public int getMaxPages() { return maxPages; }
     public void setMaxPages(int value) { maxPages = value; }
     public int getMaxCharacters() { return maxCharacters; }
